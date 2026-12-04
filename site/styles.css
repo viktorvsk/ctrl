@@ -6,6 +6,7 @@
   --muted: #5e6676;
   --border: #dce0e8;
   --primary: #4f46e5;
+  --primary-hover: #4338ca;
   --accent: #eeedff;
   --radius: .5rem;
   --body: 'Instrument Sans', system-ui, sans-serif;
@@ -25,35 +26,69 @@ p { margin: 0; }
 .topbar, .hero { border-bottom: 1px solid var(--border); background: var(--surface); }
 .navigation { min-height: 4rem; display: flex; align-items: center; gap: .4rem; }
 .navigation a { padding: .42rem .7rem; color: var(--muted); font-weight: 600; text-decoration: none; border-radius: .375rem; }
-.navigation a:hover, .navigation a[aria-current] { color: #4338ca; background: var(--accent); }
+.navigation a:hover, .navigation .nav-download { color: var(--primary-hover); background: var(--accent); }
 .navigation .brand { display: flex; align-items: center; margin-right: .9rem; padding-left: 0; color: var(--text); font: 700 1.55rem/1 var(--display); letter-spacing: -.03em; background: transparent; }
+.navigation .nav-download { margin-left: auto; }
 .brand img { margin-right: .45rem; }
 .brand span { color: var(--primary); }
-.hero { padding: 3.5rem 0 3rem; }
-h1 { font-size: clamp(2.2rem, 4vw, 2.9rem); }
-.lede { max-width: 42rem; margin: .85rem 0 2.25rem; color: var(--muted); font-size: 1.125rem; }
-.release-grid, .features-grid { display: grid; gap: 1rem; }
+.hero { padding: 4rem 0 3.25rem; }
+.hero-layout { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); align-items: center; gap: clamp(1.75rem, 4vw, 3.5rem); }
+h1 { max-width: 13em; font-size: clamp(2.5rem, 4.2vw, 3.25rem); text-wrap: balance; }
+.lede { max-width: 34em; margin: 1rem 0 1.5rem; color: var(--muted); font-size: 1.125rem; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+.hero-actions .button { margin: 0; }
+.hero-copy .requirements { margin-top: .85rem; }
+.text-link { font-weight: 650; text-underline-offset: .2em; }
+
+.screenshot { min-width: 0; margin: 0; }
+.screenshot a { display: block; border-radius: .75rem; cursor: zoom-in; }
+.screenshot img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: .75rem; background: #1d2232; box-shadow: 0 6px 12px rgb(23 25 31 / .06), 0 18px 34px -18px rgb(23 25 31 / .4); }
+.screenshot figcaption { margin-top: .6rem; color: var(--muted); font-size: .875rem; }
+
+.section { padding-block: 3.5rem; }
+.section h2 { margin-bottom: 1.5rem; font-size: clamp(1.75rem, 3vw, 2.25rem); }
+.feature { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); align-items: center; gap: clamp(1.5rem, 4vw, 3.5rem); padding-block: 1.5rem 2.25rem; }
+.feature + .feature { margin-top: 1rem; border-top: 1px solid var(--border); padding-top: 2.5rem; }
+.feature-reversed { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); }
+.feature-reversed .screenshot { grid-row: 1; grid-column: 1; }
+.feature-reversed .feature-copy { grid-row: 1; grid-column: 2; }
+.feature-copy .feature-label { margin: 0 0 .45rem; color: var(--primary-hover); font-size: .875rem; font-weight: 700; }
+.feature-copy h3 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); }
+.feature-copy p { margin-top: .75rem; color: var(--muted); }
+.history-card { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 1rem 2rem; align-items: center; margin-top: .75rem; }
+
+.guide-section { border-block: 1px solid var(--border); background: var(--surface); }
+.guide-grid, .release-grid { display: grid; gap: 1rem; }
+.guide-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding-left: 0; list-style: decimal inside; }
+.guide-grid li::marker { color: var(--primary-hover); font: 700 .875rem var(--mono); }
+.guide-grid h3 { margin-top: .55rem; }
 .release-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .card { min-width: 0; padding: 1.5rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: 0 1px 2px rgb(23 25 31 / .04); }
-.card h2 { font-size: 1.5rem; }
+.card h3 { font-size: 1.25rem; }
+.history-card h3 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); }
 .card p { margin: .55rem 0 0; color: var(--muted); }
-.requirements { font-family: var(--mono); font-size: .875rem; }
+.requirements { color: var(--muted); font-family: var(--mono); font-size: .875rem; }
 .steps { margin: .75rem 0 0; padding-left: 1.4rem; }
 .steps li + li { margin-top: .3rem; }
-code { padding: .1em .3em; border-radius: .3rem; background: #f0f2f6; font: .9em var(--mono); }
+code, kbd { padding: .1em .3em; border-radius: .3rem; background: #f0f2f6; font: .9em var(--mono); }
 .button { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: 1rem; padding: .5rem .9rem; border-radius: .375rem; background: var(--primary); color: white; font-weight: 650; text-decoration: none; }
-.button:hover { background: #4338ca; }
+.button:hover { background: var(--primary-hover); }
 [data-release="pending"] .release-ready, [data-release="ready"] .release-pending { display: none; }
-.features { padding-block: 2rem 3.5rem; }
-.features h2 { margin-bottom: 1.25rem; font-size: 1.6rem; }
-.features-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.features-grid .card { padding: 1.25rem; }
-.features h3 { font-size: 1.2rem; }
 .footer { padding: 1.25rem 0; border-top: 1px solid var(--border); background: var(--surface); color: var(--muted); font-size: .875rem; }
 
 @media (max-width: 760px) {
   .container { width: calc(100% - 2rem); }
-  .hero { padding-block: 2.5rem 2rem; }
-  .release-grid, .features-grid { grid-template-columns: 1fr; }
+  .hero, .section { padding-block: 2.5rem; }
+  .hero-layout, .feature, .feature-reversed, .history-card, .guide-grid, .release-grid { grid-template-columns: 1fr; }
+  .feature-reversed .screenshot, .feature-reversed .feature-copy { grid-area: auto; }
+  .navigation { gap: .125rem; }
+  .navigation a { padding-inline: .5rem; }
   .navigation .brand { margin-right: auto; }
+  .navigation .nav-download { margin-left: 0; }
+}
+
+@media (max-width: 390px) {
+  .navigation a { padding-inline: .375rem; font-size: .875rem; }
+  .navigation .brand { font-size: 1.3rem; }
+  .brand img { width: 26px; height: 26px; margin-right: .2rem; }
 }
