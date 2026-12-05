@@ -238,6 +238,9 @@ A green engineering pad in graphite, with one blue pencil for action and one red
 
 **The Pad Owns the Page Rule.** Pad green is the ground from the header to the footer. There are no dark sections and no white page; paper exists only as objects placed on the pad.
 
+### Sheet structure
+Eight sheets: the hero, then Deciders, Branches, History, Files ("Markdown is the new code"), Offline, Team, and Download. A sheet may hold a second block under a lettered sub-title (`.sub-title`, Archivo 800 condensed caps) when one figure cannot carry the claim, as in Files (Split, then the graph) and Team (knowledge base, then presets). The Offline sheet's figure is a ruled two-column checklist (`.flight-sheet`): drawn ticks for what works with Wi-Fi off, drawn clocks for what waits for the network. On phones the six sheet tabs set in Archivo at 66% width so all of them fit.
+
 ## Typography
 
 **Display Font:** Archivo, variable width and weight (with Helvetica Neue, Arial)

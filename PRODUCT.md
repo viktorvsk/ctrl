@@ -26,7 +26,7 @@ Lead promise (confirmed): **Stay in control as AI agents do the work.** CTRL is 
 
 ## Operating Context
 
-Teams run Claude Code and Codex against their repositories. Agents write plans, decision files, logs and notes; CTRL opens a project folder or repository as a workspace. Workspace views: Read, Write, Split, Graph, Improve. Sidebar sections in the current app: Workspace, Deciders, Prompt History, Significant Questions (the README and the tour video say "History" and "Questions"; the app's own labels win). Knowledge sync uses the active GitHub CLI account.
+Teams run Claude Code and Codex against their repositories. Agents write plans, decision files, logs and notes; CTRL opens a project folder or repository as a workspace. Workspace views: Read, Write, Split, Graph, Improve. Sidebar sections: Workspace, Deciders, History, Questions; document history is Versions. Knowledge sync uses the active GitHub CLI account.
 
 ## Capabilities and Constraints
 
@@ -37,13 +37,13 @@ Teams run Claude Code and Codex against their repositories. Agents write plans, 
 
 ## Brand Commitments
 
-- Name: **CTRL**; the app icon (`site/app-icon.png`) and the in-app identity (dark navy shell, indigo action color, SF Pro, `CTRL` wordmark in mono) as seen in the product video and screenshots.
+- Name: **CTRL**; the app icon (`site/app-icon.png`) and the in-app identity (the Engineering Pad: green-ink sidebar, green paper surfaces, pencil-indigo actions, checked-red open-question count, SF Pro) as seen in the screenshots. The icon, an evergreen keycap with an ivory ⌃, already belongs to this world.
 - Voice: plain, direct and factual; one claim per sentence, real UI names in bold.
 
 ## Evidence on Hand
 
 - 60-second feature tour video with music and on-screen captions (`site/video/`), built from the real UI with the bundled sample workspace.
-- Screenshots of Deciders, Branches, the graph and the settings preset prompt (`site/screenshots/`), captured from the current app with a fictional "Field Notes" team workspace (authors Dana, Claude, Codex). The tour video shows shorter sidebar labels ("History", "Questions") than the current app.
+- Screenshots of Deciders, Branches, History, Questions, Split mode, the graph and the settings preset prompt (`site/screenshots/`), captured from the redesigned app with a fictional "Field Notes" team workspace (authors Dana, Claude, Codex).
 - A 12-second muted hero loop of the tour's opening (`site/video/ctrl-hero-loop.*`).
 - Sample content: the "Field Notes" example workspace (release plan, beta checklist, decisions).
 - No testimonials, customer logos, press or metrics exist; do not fabricate them.

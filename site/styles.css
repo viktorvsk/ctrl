@@ -533,6 +533,69 @@ h2 {
 
 .after-file { max-width: 52ch; margin: 24px 0 0; }
 
+/* Sub-sections inside a sheet */
+
+.sub-title {
+  margin: clamp(56px, 7vw, 88px) 0 24px;
+  font: 800 1.75rem/1.1 var(--letter);
+  font-stretch: 72%;
+  text-transform: uppercase;
+}
+
+.callout-wide { margin-top: clamp(40px, 5vw, 64px); }
+.callout-note { max-width: 34ch; margin: 0; font-size: 1.0625rem; }
+
+.ledger-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(24px, 3vw, 40px);
+}
+.ledger-row > div { border-bottom: 1.5px solid rgba(31, 42, 35, 0.3); }
+
+/* Offline: a two-column checklist ruled like the header block */
+
+.flight-sheet {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  border: 2px solid var(--rule);
+  background: rgba(247, 250, 243, 0.5);
+}
+.flight-col { padding: 24px clamp(18px, 2.4vw, 32px) 28px; }
+.flight-col + .flight-col { border-left: 2px solid var(--rule); }
+.flight-title {
+  margin: 0 0 16px;
+  font: 800 1.375rem/1.1 var(--letter);
+  font-stretch: 78%;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.flight-list { margin: 0; padding: 0; list-style: none; }
+.flight-list li { position: relative; padding-left: 30px; }
+.flight-list li + li { margin-top: 12px; }
+.flight-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.25em;
+  width: 18px;
+  height: 18px;
+  background: var(--ink);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 13.5l5 5L20 6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 13.5l5 5L20 6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.flight-list-wait li::before {
+  background: var(--ink-2);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='8.5'/%3E%3Cpath d='M12 7.5V12l3 2'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='8.5'/%3E%3Cpath d='M12 7.5V12l3 2'/%3E%3C/svg%3E");
+}
+.flight-note {
+  margin: 24px 0 0;
+  padding-top: 16px;
+  border-top: 1.5px solid rgba(31, 42, 35, 0.3);
+  font-size: 15px;
+  color: var(--ink-2);
+}
+
 /* Sheet 6: steps ruled like the header block */
 
 .steps {
@@ -596,6 +659,10 @@ h2 {
   .header-block { grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.7fr) minmax(0, 1.3fr); }
   .cell-by { display: none; }
   .hero-grid, .pose-answer, .callout-layout { grid-template-columns: minmax(0, 1fr); }
+  .ledger-row { grid-template-columns: minmax(0, 1fr); }
+  .ledger-row > div { border-bottom: 0; }
+  .ledger-row > div:last-child { border-bottom: 1.5px solid rgba(31, 42, 35, 0.3); }
+  .callout-note { max-width: 62ch; }
   .print-hero { transform: rotate(0.6deg); max-width: 880px; }
   .pose-answer > .print, .callout-layout > .print { max-width: 960px; }
   .red-check { left: -48px; width: 40px; height: 40px; margin-top: -22px; }
@@ -615,6 +682,8 @@ h2 {
   .lede { font-size: 1.0625rem; }
   .tape { width: 84px; height: 26px; top: -12px; }
   .step { grid-template-columns: minmax(0, 1fr); }
+  .flight-sheet { grid-template-columns: minmax(0, 1fr); }
+  .flight-col + .flight-col { border-left: 0; border-top: 2px solid var(--rule); }
   .step h3 { grid-row: auto; }
   .step > :not(h3) { grid-column: 1; }
   .hero-grid { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
@@ -639,7 +708,8 @@ h2 {
 
 .print video a { color: var(--paper); }
 
-@media (max-width: 420px) {
-  .sheet-tabs { gap: 4px; }
-  .sheet-tabs a { padding-inline: 9px; font-size: 11.5px; letter-spacing: 0.06em; }
+@media (max-width: 520px) {
+  /* Six tabs fit a phone in narrower lettering instead of scrolling out of view. */
+  .sheet-tabs { gap: 3px; margin-right: 0; padding-right: 0; }
+  .sheet-tabs a { flex: 1 1 auto; padding-inline: 3px; font-size: 11.5px; font-stretch: 66%; letter-spacing: 0.03em; text-align: center; }
 }
