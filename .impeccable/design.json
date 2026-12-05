@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T11:43:44Z",
+  "title": "Design System: CTRL for macOS",
+  "extensions": {
+    "colorMeta": {
+      "pencil": {
+        "role": "primary",
+        "displayName": "Blue Pencil",
+        "canonical": "oklch(51.0% 0.205 275.1)",
+        "tonalRamp": [
+          "#060031",
+          "#181067",
+          "#2f2e98",
+          "#484ccb",
+          "#6571f3",
+          "#8c9cfe",
+          "#bac6fe",
+          "#eaeeff"
+        ]
+      },
+      "pencil-deep": {
+        "role": "primary",
+        "displayName": "Pressed Pencil",
+        "canonical": "oklch(44.6% 0.195 274.1)",
+        "tonalRamp": [
+          "#050032",
+          "#171364",
+          "#2d3194",
+          "#464fc6",
+          "#6373ee",
+          "#8a9cfe",
+          "#b9c6fe",
+          "#e9eeff"
+        ]
+      },
+      "pencil-wash": {
+        "role": "primary",
+        "displayName": "Pencil Wash",
+        "canonical": "oklch(51.0% 0.205 275.1)",
+        "tonalRamp": [
+          "#060031",
+          "#181067",
+          "#2f2e98",
+          "#484ccb",
+          "#6571f3",
+          "#8c9cfe",
+          "#bac6fe",
+          "#eaeeff"
+        ],
+        "note": "Blue Pencil at 12% alpha; ramp is the base hue."
+      },
+      "on-pencil": {
+        "role": "neutral",
+        "displayName": "On Pencil",
+        "canonical": "oklch(100.0% 0.000 0.0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ],
+        "note": "Text and labels on indigo fills."
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Check Red",
+        "canonical": "oklch(55.5% 0.184 28.5)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4d0001",
+          "#7f0807",
+          "#ae2720",
+          "#d64f42",
+          "#f47d6e",
+          "#feb4a9",
+          "#ffe9e5"
+        ]
+      },
+      "pad": {
+        "role": "neutral",
+        "displayName": "Pad Green",
+        "canonical": "oklch(92.7% 0.032 132.3)",
+        "tonalRamp": [
+          "#080d05",
+          "#21271c",
+          "#3d4537",
+          "#5b6553",
+          "#7c8674",
+          "#9fa998",
+          "#c4ccbe",
+          "#eaf1e5"
+        ]
+      },
+      "pad-header": {
+        "role": "neutral",
+        "displayName": "Header Green",
+        "canonical": "oklch(90.5% 0.042 133.0)",
+        "tonalRamp": [
+          "#070d04",
+          "#20281a",
+          "#3b4634",
+          "#596650",
+          "#798870",
+          "#9daa94",
+          "#c2cdbb",
+          "#e8f2e2"
+        ]
+      },
+      "grid": {
+        "role": "neutral",
+        "displayName": "Grid Green",
+        "canonical": "oklch(65.8% 0.084 147.6)",
+        "tonalRamp": [
+          "#001002",
+          "#0e2c14",
+          "#274c2c",
+          "#416d47",
+          "#619067",
+          "#89b18d",
+          "#b1d4b4",
+          "#daf8dd"
+        ],
+        "note": "rgb(110, 160, 116) at 22% alpha; ramp is the base hue."
+      },
+      "grid-major": {
+        "role": "neutral",
+        "displayName": "Major Grid Green",
+        "canonical": "oklch(65.8% 0.084 147.6)",
+        "tonalRamp": [
+          "#001002",
+          "#0e2c14",
+          "#274c2c",
+          "#416d47",
+          "#619067",
+          "#89b18d",
+          "#b1d4b4",
+          "#daf8dd"
+        ],
+        "note": "rgb(110, 160, 116) at 42% alpha; ramp is the base hue."
+      },
+      "margin-rule": {
+        "role": "neutral",
+        "displayName": "Margin Green",
+        "canonical": "oklch(70.6% 0.079 147.4)",
+        "tonalRamp": [
+          "#001002",
+          "#102c15",
+          "#294b2e",
+          "#436d49",
+          "#648f69",
+          "#8bb18e",
+          "#b2d3b5",
+          "#dcf7de"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "oklch(27.2% 0.020 156.9)",
+        "tonalRamp": [
+          "#070d09",
+          "#202722",
+          "#3b453e",
+          "#59655d",
+          "#7a867e",
+          "#9da8a1",
+          "#c2ccc5",
+          "#e9f1eb"
+        ],
+        "note": "Also the stylesheet's --rule."
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Graphite 2",
+        "canonical": "oklch(40.0% 0.032 154.8)",
+        "tonalRamp": [
+          "#060d08",
+          "#1d2820",
+          "#37463c",
+          "#54675a",
+          "#75887a",
+          "#99aa9e",
+          "#becec3",
+          "#e6f2e9"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Graphite 3",
+        "canonical": "oklch(50.1% 0.032 153.2)",
+        "tonalRamp": [
+          "#060d08",
+          "#1d2820",
+          "#38463c",
+          "#556659",
+          "#75887a",
+          "#99aa9e",
+          "#bfcec3",
+          "#e6f2e9"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Print Paper",
+        "canonical": "oklch(98.1% 0.010 125.7)",
+        "tonalRamp": [
+          "#0b0c09",
+          "#242622",
+          "#41433e",
+          "#60625d",
+          "#81837d",
+          "#a4a6a1",
+          "#c8cac5",
+          "#edefeb"
+        ]
+      },
+      "paper-head": {
+        "role": "neutral",
+        "displayName": "Paper Head",
+        "canonical": "oklch(95.1% 0.022 130.0)",
+        "tonalRamp": [
+          "#090c07",
+          "#23271f",
+          "#3f443a",
+          "#5d6458",
+          "#7e8578",
+          "#a1a79c",
+          "#c6cbc1",
+          "#ecf0e8"
+        ]
+      },
+      "paper-veil": {
+        "role": "neutral",
+        "displayName": "Paper Veil",
+        "canonical": "oklch(98.1% 0.010 125.7)",
+        "tonalRamp": [
+          "#0b0c09",
+          "#242622",
+          "#41433e",
+          "#60625d",
+          "#81837d",
+          "#a4a6a1",
+          "#c8cac5",
+          "#edefeb"
+        ],
+        "note": "Print Paper at 55% alpha; ramp is the base hue."
+      },
+      "tape": {
+        "role": "neutral",
+        "displayName": "Tape",
+        "canonical": "oklch(92.3% 0.078 101.4)",
+        "tonalRamp": [
+          "#0e0b00",
+          "#2b2601",
+          "#494317",
+          "#6a632e",
+          "#8b844f",
+          "#ada779",
+          "#d0cba3",
+          "#f4f0cf"
+        ],
+        "note": "rgb(240, 232, 172) at 78% alpha; ramp is the base hue."
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero's 'Stay in control' only; upper case."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "One per sheet; upper case, max 17ch."
+      },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "The hero's second line, sentence case, Graphite 2."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Step names in the ruled steps column; upper case."
+      },
+      "cell-value": {
+        "displayName": "Cell value",
+        "purpose": "Header block values and the Checked action."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Primary pencil buttons."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Header block cell labels, upper case."
+      },
+      "tab-label": {
+        "displayName": "Tab label",
+        "purpose": "Sheet tabs, upper case."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; 16px at 720px and below."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero lede, max 36em; sheet ledes use 1.125rem at max 62ch."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Print captions in Graphite 2."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "File bodies only; 11px at 720px and below."
+      },
+      "file-name": {
+        "displayName": "File name",
+        "purpose": "The path strip on a file print."
+      }
+    },
+    "shadows": [
+      {
+        "name": "placed-print",
+        "value": "0 14px 30px -12px rgba(31, 42, 35, 0.38), 0 2px 5px rgba(31, 42, 35, 0.12)",
+        "purpose": "Screenshot prints; the primary button on hover."
+      },
+      {
+        "name": "low-print",
+        "value": "0 6px 16px -8px rgba(31, 42, 35, 0.3), 0 1px 2px rgba(31, 42, 35, 0.1)",
+        "purpose": "File prints; the primary button at rest."
+      },
+      {
+        "name": "stuck-header",
+        "value": "0 10px 24px -16px rgba(31, 42, 35, 0.5)",
+        "purpose": "The sticky header after 4px of scroll."
+      },
+      {
+        "name": "tape",
+        "value": "0 1px 3px rgba(31, 42, 35, 0.14)",
+        "purpose": "The lifted edge of masking tape."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid #4b4fd8; outline-offset: 3px",
+        "purpose": "Every focus-visible state; the Checked cell uses a 3px graphite ring inset 6px."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing: exponential ease-out for every transition and stroke."
+      },
+      {
+        "name": "state",
+        "value": "160ms",
+        "purpose": "Hover and selection colour, button lift."
+      },
+      {
+        "name": "header-stuck",
+        "value": "200ms",
+        "purpose": "Header shadow appearing on scroll."
+      },
+      {
+        "name": "file-write",
+        "value": "400ms",
+        "purpose": "An answered value taking its pencil colour and wash."
+      },
+      {
+        "name": "check-draw",
+        "value": "700ms stroke-dashoffset 56 to 0",
+        "purpose": "The red check drawn once beside user_answer; redrawn on every answer."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition and animation durations 0.01ms; no smooth scroll; hero loop does not autoplay",
+        "purpose": "Static page under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1080px",
+        "note": "max-width; grids to one column, By cell hidden."
+      },
+      {
+        "name": "mobile",
+        "value": "720px",
+        "note": "max-width; two-cell header, hero reorder, cropped prints, stacked steps."
+      },
+      {
+        "name": "narrow",
+        "value": "420px",
+        "note": "max-width; tighter sheet tabs."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Pencil Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The primary action: Download for Mac (or Get CTRL while the release is pending).",
+      "html": "<a class=\"ds-pencil-button\" href=\"#\">Download for Mac</a>",
+      "css": ".ds-pencil-button { display: inline-flex; align-items: center; min-height: 52px; padding: 12px 24px; font: 750 18px/1.2 var(--letter, 'Archivo', 'Helvetica Neue', Arial, sans-serif); font-stretch: 95%; color: #fff; text-decoration: none; background: var(--pencil, #4b4fd8); border: 2px solid var(--ink, #1f2a23); border-radius: 4px; box-shadow: var(--shadow-low, 0 6px 16px -8px rgba(31, 42, 35, 0.3), 0 1px 2px rgba(31, 42, 35, 0.1)); transition: background-color 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)), transform 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-pencil-button:hover { background: var(--pencil-deep, #3a3dbd); transform: translateY(-1px); box-shadow: var(--shadow, 0 14px 30px -12px rgba(31, 42, 35, 0.38), 0 2px 5px rgba(31, 42, 35, 0.12)); } .ds-pencil-button:active { transform: translateY(0); box-shadow: var(--shadow-low, 0 6px 16px -8px rgba(31, 42, 35, 0.3), 0 1px 2px rgba(31, 42, 35, 0.1)); } .ds-pencil-button:focus-visible { outline: 3px solid var(--pencil, #4b4fd8); outline-offset: 3px; }"
+    },
+    {
+      "name": "Tour Link",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The secondary action: a lettered link with an indigo underline and a quiet SF note.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Watch the full tour<span class=\"ds-link-note\"> · 1 min, with sound</span></a>",
+      "css": ".ds-text-link { font: 650 17px/1.3 var(--letter, 'Archivo', 'Helvetica Neue', Arial, sans-serif); font-stretch: 95%; color: var(--ink, #1f2a23); text-decoration: underline; text-decoration-color: var(--pencil, #4b4fd8); text-decoration-thickness: 1.5px; text-underline-offset: 0.3em; } .ds-link-note { font-weight: 500; color: var(--ink-2, #3a4d40); } .ds-text-link:focus-visible { outline: 3px solid var(--pencil, #4b4fd8); outline-offset: 3px; border-radius: 3px; }"
+    },
+    {
+      "name": "Header Block",
+      "kind": "nav",
+      "refersTo": "header-cell",
+      "description": "The sticky engineering title block: Project, Sheet, By, and the indigo Checked by you cell holding the download.",
+      "html": "<div class=\"ds-header-block\"><a class=\"ds-cell\" href=\"#\"><span class=\"ds-cell-label\">Project</span><span class=\"ds-cell-value ds-strong\">CTRL <span class=\"ds-light\">for macOS</span></span></a><div class=\"ds-cell\"><span class=\"ds-cell-label\">Sheet</span><span class=\"ds-cell-value\">2 of 6</span></div><div class=\"ds-cell\"><span class=\"ds-cell-label\">By</span><span class=\"ds-cell-value\">Claude Code, Codex</span></div><div class=\"ds-cell ds-cell-checked\"><span class=\"ds-cell-label\">Checked by you</span><a class=\"ds-cell-action\" href=\"#\">Download for Mac</a></div></div>",
+      "css": ".ds-header-block { display: grid; grid-template-columns: 1.7fr 0.7fr 1.3fr 1.3fr; border: 2px solid var(--ink, #1f2a23); background: var(--paper-head, #eaf2e3); color: var(--ink, #1f2a23); } .ds-cell { position: relative; display: flex; flex-direction: column; justify-content: center; min-width: 0; padding: 5px 14px 7px; color: inherit; text-decoration: none; } .ds-cell + .ds-cell { border-left: 2px solid var(--ink, #1f2a23); } .ds-cell-label { font: 650 11px/1.3 var(--letter, 'Archivo', 'Helvetica Neue', Arial, sans-serif); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-2, #3a4d40); } .ds-cell-value { font: 600 19px/1.3 var(--letter, 'Archivo', 'Helvetica Neue', Arial, sans-serif); font-stretch: 92%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; } .ds-strong { font-weight: 800; letter-spacing: 0.02em; } .ds-light { font-weight: 500; letter-spacing: 0; } .ds-cell-checked { background: var(--pencil, #4b4fd8); color: #fff; transition: background-color 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-cell-checked:hover { background: var(--pencil-deep, #3a3dbd); } .ds-cell-checked .ds-cell-label { color: rgba(255, 255, 255, 0.86); } .ds-cell-action { font: 750 19px/1.3 var(--letter, 'Archivo', 'Helvetica Neue', Arial, sans-serif); font-stretch: 92%; color: #fff; text-decoration: none; white-space: nowrap; } .ds-cell-action::after { content: ''; position: absolute; inset: 0; } .ds-cell-action:focus-visible { outline: none; } .ds-cell-checked:focus-within { outline: 3px solid var(--ink, #1f2a23); outline-offset: -6px; } .ds-cell:focus-visible { outline: 3px solid var(--pencil, #4b4fd8); outline-offset: 3px; }"
+    },
+    {
+      "name": "Sheet Tabs",
+      "kind": "nav",
+      "refersTo": "sheet-tab",
+      "description": "Identical file tabs hanging from the header; the sheet in view inverts to graphite.",
+      "html": "<nav class=\"ds-tabs\" aria-label=\"Sheets\"><a href=\"#\" aria-current=\"true\">Deciders</a><a href=\"#\">Branches</a><a href=\"#\">History</a><a href=\"#\">Team</a></nav>",
+      "css": ".ds-tabs { display: flex; gap: 6px; border-bottom: 2px solid var(--ink, #1f2a23); padding-left: 8px; } .ds-tabs a { flex: none; padding: 6px 16px 5px; font: 700 13px/1.3 var(--letter, 'Archivo', 'Helvetica Neue', Arial, sans-serif); letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; color: var(--ink, #1f2a23); background: rgba(247, 250, 243, 0.55); border: 2px solid var(--ink, #1f2a23); border-bottom: 0; border-radius: 8px 8px 0 0; transition: background-color 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)), color 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-tabs a:hover { background: var(--paper, #f7faf3); } .ds-tabs a[aria-current='true'] { background: var(--ink, #1f2a23); color: var(--paper, #f7faf3); } .ds-tabs a:focus-visible { outline: 3px solid var(--pencil, #4b4fd8); outline-offset: 3px; }"
+    },
+    {
+      "name": "Taped Print",
+      "kind": "card",
+      "refersTo": "print",
+      "description": "A real screenshot printed on paper and taped to the pad, with an SF caption.",
+      "html": "<figure class=\"ds-print\"><span class=\"ds-tape\"></span><div class=\"ds-print-image\"></div><figcaption>The same question in CTRL, from the fictional Field Notes workspace.</figcaption></figure>",
+      "css": ".ds-print { position: relative; margin: 16px 0 0; max-width: 420px; padding: 10px 10px 0; background: var(--paper, #f7faf3); border-radius: 3px; box-shadow: var(--shadow, 0 14px 30px -12px rgba(31, 42, 35, 0.38), 0 2px 5px rgba(31, 42, 35, 0.12)); } .ds-print-image { aspect-ratio: 16 / 10; background: #22243a; border-radius: 2px; } .ds-print figcaption { padding: 10px 6px 12px; font: 400 14px/1.45 var(--body, -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif); color: var(--ink-2, #3a4d40); } .ds-tape { position: absolute; top: -16px; left: calc(50% - 56px); z-index: 2; width: 112px; height: 32px; background: var(--tape, rgba(240, 232, 172, 0.78)); box-shadow: 0 1px 3px rgba(31, 42, 35, 0.14); transform: rotate(-2deg); }"
+    },
+    {
+      "name": "File Print with Check",
+      "kind": "custom",
+      "refersTo": "file-body",
+      "description": "A real agent file printed on paper; an answered value is written in pencil and checked in red in the margin.",
+      "html": "<div class=\"ds-file\"><p class=\"ds-file-name\">plans/storage.decider.yml</p><pre class=\"ds-file-body\"><span class=\"ds-c\"># Written by Codex while fixing upload retry.</span>\ntitle: Storage migration\n<span class=\"ds-answer-line\">user_answer: <span class=\"ds-written\">\"Keep a separate local queue\"</span><svg class=\"ds-check\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M8 26l11 11L41 11\"/></svg></span></pre></div>",
+      "css": ".ds-file { margin-left: 64px; background: var(--paper, #f7faf3); border-radius: 3px; box-shadow: var(--shadow-low, 0 6px 16px -8px rgba(31, 42, 35, 0.3), 0 1px 2px rgba(31, 42, 35, 0.1)); } .ds-file-name { margin: 0; padding: 9px 18px; font: 600 13px/1.3 var(--mono, ui-monospace, 'SF Mono', Menlo, monospace); color: var(--ink-2, #3a4d40); background: var(--paper-head, #eaf2e3); border-bottom: 1.5px solid rgba(31, 42, 35, 0.2); border-radius: 3px 3px 0 0; } .ds-file-body { margin: 0; padding: 16px 18px 20px; font: 13.5px/1.65 var(--mono, ui-monospace, 'SF Mono', Menlo, monospace); color: var(--ink, #1f2a23); } .ds-c { color: var(--ink-3, #56695b); } .ds-answer-line { position: relative; display: inline-block; } .ds-written { color: var(--pencil-deep, #3a3dbd); font-weight: 700; background: var(--pencil-wash, rgba(75, 79, 216, 0.12)); border-radius: 3px; } .ds-check { position: absolute; left: -64px; top: 50%; width: 40px; height: 40px; margin-top: -22px; fill: none; stroke: var(--red, #c8372d); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 56; stroke-dashoffset: 56; animation: ds-draw 700ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)) 300ms forwards; } @keyframes ds-draw { to { stroke-dashoffset: 0; } } @media (prefers-reduced-motion: reduce) { .ds-check { animation: none; stroke-dashoffset: 0; } }"
+    },
+    {
+      "name": "Answer Option",
+      "kind": "button",
+      "refersTo": "answer-option",
+      "description": "One answer on the answer pad: a key cap, the option in SF Pro, and an optional Recommended tag.",
+      "html": "<div class=\"ds-answers\"><button type=\"button\" class=\"ds-option\" aria-pressed=\"true\"><kbd class=\"ds-kbd\">1</kbd><span>Keep a separate local queue <span class=\"ds-rec\">Recommended</span></span></button><button type=\"button\" class=\"ds-option\" aria-pressed=\"false\"><kbd class=\"ds-kbd\">2</kbd><span>Write directly to the new store</span></button></div>",
+      "css": ".ds-answers { display: grid; gap: 10px; max-width: 420px; } .ds-option { display: flex; align-items: center; gap: 14px; width: 100%; padding: 12px 14px; font: 500 16px/1.35 var(--body, -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif); color: var(--ink, #1f2a23); text-align: left; background: rgba(247, 250, 243, 0.55); border: 2px solid var(--ink, #1f2a23); border-radius: 4px; cursor: pointer; transition: background-color 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)), border-color 160ms var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-option:hover { background: var(--paper, #f7faf3); } .ds-option[aria-pressed='true'] { background: var(--pencil-wash, rgba(75, 79, 216, 0.12)); border-color: var(--pencil, #4b4fd8); } .ds-option:focus-visible { outline: 3px solid var(--pencil, #4b4fd8); outline-offset: 3px; } .ds-kbd { display: inline-grid; place-items: center; flex: none; min-width: 1.6em; height: 1.6em; padding: 0 0.3em; font: 700 15px/1 var(--letter, 'Archivo', 'Helvetica Neue', Arial, sans-serif); color: var(--ink, #1f2a23); background: var(--paper, #f7faf3); border: 1.5px solid var(--ink, #1f2a23); border-bottom-width: 3px; border-radius: 5px; } .ds-rec { margin-left: 6px; font: 700 11px/1 var(--letter, 'Archivo', 'Helvetica Neue', Arial, sans-serif); letter-spacing: 0.1em; text-transform: uppercase; color: var(--pencil-deep, #3a3dbd); white-space: nowrap; }"
+    },
+    {
+      "name": "Ruled Step",
+      "kind": "custom",
+      "refersTo": "number-balloon",
+      "description": "The download sheet's ruled steps column: a number balloon, a lettered step name, and its content.",
+      "html": "<ol class=\"ds-steps\"><li class=\"ds-step\"><span class=\"ds-num\">1</span><h3>Download</h3><p>The installer is signed with Developer ID and notarized by Apple.</p></li><li class=\"ds-step\"><span class=\"ds-num\">2</span><h3>Install</h3><p>Open <code>CTRL.dmg</code>, drag CTRL into Applications, then open it from there.</p></li></ol>",
+      "css": ".ds-steps { margin: 0; padding: 0; list-style: none; border: 2px solid var(--ink, #1f2a23); background: rgba(247, 250, 243, 0.5); color: var(--ink, #1f2a23); } .ds-step { position: relative; display: grid; grid-template-columns: 10rem 1fr; gap: 8px 32px; align-items: start; padding: 24px 24px 26px 76px; } .ds-step + .ds-step { border-top: 2px solid var(--ink, #1f2a23); } .ds-num { position: absolute; left: 24px; top: 20px; display: grid; place-items: center; width: 36px; height: 36px; font: 800 17px/1 var(--letter, 'Archivo', 'Helvetica Neue', Arial, sans-serif); background: var(--paper, #f7faf3); border: 2.5px solid var(--ink, #1f2a23); border-radius: 50%; } .ds-step h3 { margin: 0; font: 800 1.75rem/1.1 var(--letter, 'Archivo', 'Helvetica Neue', Arial, sans-serif); font-stretch: 72%; text-transform: uppercase; } .ds-step p { margin: 0; font: 400 17px/1.55 var(--body, -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif); } .ds-step code { font: 0.9em/1 var(--mono, ui-monospace, 'SF Mono', Menlo, monospace); padding: 0.18em 0.38em; border-radius: 4px; background: rgba(247, 250, 243, 0.7); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Engineer's Computation Pad",
+    "overview": "The page is one sheet-by-sheet engineering pad in pad green. Agents are the draughtsmen who fill the sheets; the visitor is the engineer who signs the Checked box. Everything on the page is either the pad itself (the green ground, its measuring grid, its binding margin, ruled boxes drawn in graphite) or something placed on it (real app screenshots printed and taped down, real files printed on paper, key caps, numbered balloons). The pad never changes colour from top to bottom; sections are sheets separated by perforations, not coloured bands.\n\nLettering is technical: Archivo condensed caps, the way a title block or a drawing is lettered, carry headings, labels, tabs and buttons. Sentences are set in the Mac's own SF Pro, and SF Mono appears only where a file, path or code is shown. Indigo is the blue pencil: the single action colour, used for what the visitor can do and for what they have just done. Red is reserved for one mark, the check drawn beside a decision once it is answered.\n\nDensity is calm and generous. Each sheet has one lettered heading, one lede and one working figure. Motion is a pencil stroke drawn once and then left alone; there is no ambient animation beyond the muted hero loop, and none at all under reduced motion. The world rejects the dark developer-tool hero with a floating screenshot and the grid of feature cards.",
+    "keyCharacteristics": [
+      "Pad green ground across the whole page, with a 24px measuring grid, 120px major lines and a fixed 2px margin rule.",
+      "Graphite ink and 2px ruled boxes for structure: the header block, the sheet tabs, the steps column.",
+      "Real screenshots as paper prints with translucent tape; real files as paper file prints.",
+      "Archivo condensed caps for lettering, SF Pro for sentences, SF Mono only for files.",
+      "Indigo as the only action colour; red only for the answered check.",
+      "Pencil-stroke motion, drawn once, with exponential ease-out."
+    ],
+    "rules": [
+      {
+        "name": "The Blue Pencil Rule",
+        "body": "Indigo means \"you can act here\" or \"you acted here\". It is never used for decoration, headings, illustration or background areas beyond the header's Checked cell.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Red Check Rule",
+        "body": "Red appears only as the check stroke drawn when a decision is answered. Do not use it for errors, emphasis, badges or links.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pad Owns the Page Rule",
+        "body": "Pad green is the ground from the header to the footer. There are no dark sections and no white page; paper exists only as objects placed on the pad.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lettering Rule",
+        "body": "Archivo carries headings, labels, tabs, numbers and buttons, almost always in caps. Paragraphs, list items, captions and answer options are always SF Pro in sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono Means File Rule",
+        "body": "SF Mono appears only for file names, file contents, paths and code. Never for labels, stats or decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The Margin Rule",
+        "body": "One green margin rule runs the full height of the page at the `margin` offset, and the grid is measured from it. Content never crosses to its left.",
+        "section": "layout"
+      },
+      {
+        "name": "The Placed Object Rule",
+        "body": "A shadow means a physical object lies on the pad. Ruled boxes drawn on the pad use 2px graphite borders and never a shadow; the one exception is the sticky header, which casts a soft shadow only while content scrolls under it.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep Pad Green with its 24px and 120px grid as the ground of every sheet, measured from the margin rule.",
+      "**Do** use Blue Pencil for every action and focus state and for showing where the visitor's own answer landed, and nothing else.",
+      "**Do** reserve Check Red for the check drawn when a decision is answered.",
+      "**Do** letter headings, labels, tabs and buttons in Archivo condensed through the `wdth` axis (64–95), mostly in caps, and set every sentence in SF Pro.",
+      "**Do** show real app screenshots as taped prints and real file formats as file prints, with captions that say when a workspace is fictional.",
+      "**Do** draw structure with 2px graphite rules (header block, tabs, steps), and keep shadows for objects placed on the pad.",
+      "**Do** draw pencil strokes once with the system ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`), and keep the page static under reduced motion.",
+      "**Do** keep a ready and a pending twin for every download action, switched by `data-release`."
+    ],
+    "donts": [
+      "**Don't** build a dark developer-tool hero with a floating screenshot, or a grid of feature cards.",
+      "**Don't** introduce a second action colour, a gradient, or coloured section bands; the pad never changes colour.",
+      "**Don't** use red for errors, emphasis, badges or links.",
+      "**Don't** set paragraphs, captions or answer options in Archivo or in all caps.",
+      "**Don't** use SF Mono for anything that is not a file, path or code.",
+      "**Don't** put a shadow on a ruled box (other than the stuck header), or round the corners of the header block, steps or ledger.",
+      "**Don't** rotate prints other than the hero print, or loop decorative motion; the only motion is a stroke drawn once, a state change, or the muted hero loop.",
+      "**Don't** add eyebrow labels above sheet headlines; each sheet opens with its lettered headline."
+    ]
+  }
+}
