@@ -3,146 +3,232 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CTRL is a macOS workspace for reviewing AI coding agents’ work, answering their questions, and finding the project notes and conversations behind a decision.">
-  <title>CTRL for macOS — Review AI coding agents’ work</title>
+  <meta name="description" content="CTRL is a free macOS app for teams using Claude Code and Codex: answer agents’ questions with one key, find the branches they left unfinished, and keep their files and conversations on your Mac.">
+  <meta name="theme-color" content="#dfecd6">
+  <title>CTRL for macOS — Stay in control as AI agents do the work</title>
   <link rel="icon" href="./app-icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;family=Instrument+Sans:wght@400..700&amp;family=JetBrains+Mono&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;display=swap">
   <link rel="stylesheet" href="./styles.css">
+  <script src="./pad.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="topbar">
-    <nav class="container navigation" aria-label="Main">
-      <a class="brand" href="./" aria-label="CTRL home"><img src="./app-icon.png" width="30" height="30" alt="">CTRL<span aria-hidden="true">.</span></a>
-      <a href="#tour">Tour</a>
-      <a class="nav-product" href="#product">Product</a>
-      <a href="#guide">Quick start</a>
-      <a class="nav-download" href="#download">Download</a>
+
+  <header class="pad-header">
+    <div class="header-block">
+      <a class="cell cell-project" href="#top">
+        <span class="cell-label">Project</span>
+        <span class="cell-value"><img src="./app-icon.png" width="28" height="28" alt="">CTRL<span class="for-mac"> for macOS</span></span>
+      </a>
+      <div class="cell cell-sheet" aria-hidden="true">
+        <span class="cell-label">Sheet</span>
+        <span class="cell-value"><span data-sheet-now>1</span> of 6</span>
+      </div>
+      <div class="cell cell-by">
+        <span class="cell-label">By</span>
+        <span class="cell-value">Claude Code, Codex</span>
+      </div>
+      <div class="cell cell-checked">
+        <span class="cell-label">Checked by you</span>
+        <a class="cell-action release-ready" href="./CTRL.dmg" download>Download for Mac</a>
+        <a class="cell-action release-pending" href="#download">Get CTRL</a>
+      </div>
+    </div>
+    <nav class="sheet-tabs" aria-label="Sheets">
+      <a href="#deciders">Deciders</a>
+      <a href="#branches">Branches</a>
+      <a href="#history">History</a>
+      <a href="#team">Team</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="title">
-      <div class="container hero-layout">
+    <section class="sheet sheet-hero" id="top" data-sheet="1" aria-labelledby="title">
+      <div class="sheet-inner hero-grid">
         <div class="hero-copy">
-          <h1 id="title">Review your AI coding agents’ work</h1>
-          <p class="lede">CTRL is a Mac app for reading project plans, answering questions agents leave for you, and finding the conversations behind a decision.</p>
+          <h1 id="title"><span class="h1-main">Stay in control</span> <span class="h1-sub">as AI agents do the work</span></h1>
+          <p class="lede">Claude Code and Codex leave questions, branches, sessions and files across your repositories. CTRL keeps them in one workspace on your Mac, where you read, decide and answer with one key.</p>
           <div class="hero-actions">
-            <a class="button release-ready" href="./CTRL.dmg" download>Download for Mac</a>
-            <a class="button release-pending" href="#tour">Watch the tour</a>
-            <a class="text-link release-ready" href="#tour">Watch the 1-minute tour</a>
-            <a class="text-link release-pending" href="#guide">Quick start</a>
+            <a class="pencil-button release-ready" href="./CTRL.dmg" download>Download for Mac</a>
+            <a class="pencil-button release-pending" href="#download">Get CTRL</a>
+            <a class="text-link" href="./video/ctrl-tour.mp4" data-play-tour>Watch the full tour<span class="link-note"> · 1 min, with sound</span></a>
           </div>
-          <p class="requirements">macOS 14+ · Apple silicon</p>
+          <ul class="ticks" aria-label="What you get">
+            <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13.5l5 5L20 6"/></svg>Free to download</li>
+            <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13.5l5 5L20 6"/></svg>Local, no CTRL account</li>
+            <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13.5l5 5L20 6"/></svg>Search, summaries and history work offline</li>
+          </ul>
+          <p class="requirements">macOS 14+ on Apple silicon</p>
         </div>
-        <figure class="screenshot">
-          <a href="./screenshots/workspace.webp" aria-label="View the full-size Workspace screenshot">
-            <img src="./screenshots/workspace.webp" width="1800" height="1130" fetchpriority="high" alt="CTRL’s Workspace with a tree of project files and the Field Notes release plan open in Read mode">
-          </a>
-          <figcaption>Review a release plan alongside the notes, checklist, and decisions it links to.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="tour" id="tour" aria-labelledby="tour-title">
-      <div class="container tour-layout">
-        <div class="tour-copy">
-          <h2 id="tour-title">See CTRL in a minute</h2>
-          <p>Answer an agent’s question with one key, find the branches it left behind, search your Claude Code and Codex history, and summarize a plan on your Mac, even offline.</p>
-        </div>
-        <figure class="tour-video">
-          <video controls playsinline preload="metadata" poster="./video/ctrl-tour-poster.jpg" width="1280" height="720" aria-describedby="tour-caption">
-            <source src="./video/ctrl-tour-1080.webm" type='video/webm; codecs="av01.0.08M.08, opus"' media="(min-width: 761px)">
-            <source src="./video/ctrl-tour.webm" type='video/webm; codecs="av01.0.05M.08, opus"'>
-            <source src="./video/ctrl-tour.mp4" type='video/mp4; codecs="avc1.640028, mp4a.40.2"'>
+        <figure class="print print-hero" id="tour">
+          <span class="tape tape-left" aria-hidden="true"></span>
+          <span class="tape tape-right" aria-hidden="true"></span>
+          <video class="hero-video" muted loop playsinline preload="metadata" poster="./video/ctrl-hero-poster.jpg" width="1280" height="720" aria-describedby="hero-caption">
+            <source src="./video/ctrl-hero-loop.webm" type='video/webm; codecs="av01.0.05M.08"'>
+            <source src="./video/ctrl-hero-loop.mp4" type='video/mp4; codecs="avc1.640028"'>
             <a href="./video/ctrl-tour.mp4">Download the CTRL tour video (MP4)</a>
           </video>
-          <figcaption id="tour-caption">A 60-second tour of Deciders, Branches, Prompt History, the graph, local summaries, and team presets, with music and on-screen captions.</figcaption>
+          <figcaption id="hero-caption"><span data-caption-loop>The opening of the tour, muted: an agent asks, you answer with one key.</span><span data-caption-tour hidden>The 60-second tour: Deciders, Branches, Prompt History, the graph, local summaries, offline search and team presets.</span></figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="container section" id="product" aria-labelledby="product-title">
-      <h2 id="product-title">What CTRL helps you do</h2>
-
-      <article class="feature">
-        <div class="feature-copy">
-          <h3>Make the calls your agents need</h3>
-          <p>In <strong>Deciders</strong>, review open questions, compare the proposed options, and choose one or write your own answer. CTRL saves the decision in the same project file so your agent can pick it up.</p>
+    <section class="sheet" id="deciders" data-sheet="2" aria-labelledby="deciders-title">
+      <div class="sheet-inner">
+        <h2 id="deciders-title">Answer an agent’s question with one key</h2>
+        <p class="sheet-lede">Agents leave questions as <code>.decider.yml</code> files in the repository. In <strong>Deciders</strong> you compare the options, press <kbd>1</kbd> or <kbd>2</kbd>, and CTRL writes your answer back into the same file for the agent to read.</p>
+        <div class="pose-answer">
+          <div class="pose">
+            <div class="file-print">
+              <p class="file-name">plans/storage.decider.yml</p>
+<pre class="file-body"><code><span class="y-c"># Written by Codex while fixing upload retry.</span>
+title: Storage migration
+questions:
+  - id: migration-window
+    title: Where should unsynced notes live
+      during the storage migration?
+    options:
+      - value: Keep a separate local queue
+        recommended: true
+      - value: Write directly to the new store
+<span class="answer-line" data-answer-line>    user_answer: <span class="y-answer" data-answer-value>""</span></span>
+    user_answered_at: <span class="y-answer" data-answer-time>null</span></code></pre>
+              <svg class="red-check" data-red-check viewBox="0 0 48 48" aria-hidden="true"><path d="M8 26l11 11L41 11"/></svg>
+            </div>
+            <div class="answer-pad" role="group" aria-labelledby="answer-pad-title">
+              <p class="answer-title" id="answer-pad-title">Answer it here</p>
+              <button type="button" class="answer-option" data-answer="Keep a separate local queue" aria-keyshortcuts="1"><kbd>1</kbd><span>Keep a separate local queue <span class="recommended">Recommended</span></span></button>
+              <button type="button" class="answer-option" data-answer="Write directly to the new store" aria-keyshortcuts="2"><kbd>2</kbd><span>Write directly to the new store</span></button>
+              <p class="answer-status" data-answer-status aria-live="polite">The file is waiting for your answer.</p>
+            </div>
+          </div>
+          <figure class="print">
+            <span class="tape tape-top" aria-hidden="true"></span>
+            <a class="crop" href="./screenshots/deciders.webp" aria-label="View the full-size Deciders screenshot" style="--cx: 1104; --cy: 280; --cw: 435; --ch: 500">
+              <span class="crop-inner"><img src="./screenshots/deciders.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s Deciders view of plans/storage.decider.yml: the question “Where should unsynced notes live during the storage migration?” with the recommended option to keep a separate local queue, the option to write directly to the new store, and fields for a custom answer and a note for the agent"></span>
+            </a>
+            <figcaption>The same question in CTRL, from the fictional Field Notes workspace.</figcaption>
+          </figure>
         </div>
-        <figure class="screenshot">
-          <a href="./screenshots/deciders.webp" aria-label="View the full-size Deciders screenshot">
-            <img src="./screenshots/deciders.webp" width="1800" height="1130" loading="lazy" alt="Deciders showing an open question about note export, a recommended option, a second option, and a field for a custom answer">
-          </a>
-          <figcaption>Decide whether note export belongs in the first beta.</figcaption>
-        </figure>
-      </article>
-
-      <article class="feature feature-reversed">
-        <div class="feature-copy">
-          <h3>Find the notes behind a plan</h3>
-          <p>In <strong>Workspace</strong>, open a project folder and search its files. Follow document links or open the graph to see how a plan, checklist, and decision connect. Edit Markdown in place when the plan changes.</p>
-        </div>
-        <figure class="screenshot">
-          <a href="./screenshots/graph.webp" aria-label="View the full-size workspace graph screenshot">
-            <img src="./screenshots/graph.webp" width="1800" height="1130" loading="lazy" alt="A workspace graph connecting the example release plan, beta test checklist, and decision files">
-          </a>
-          <figcaption>Follow links between the plan, test checklist, and release decisions.</figcaption>
-        </figure>
-      </article>
-
-      <article class="card history-card">
-        <div class="feature-copy">
-          <h3>Pick up where a session left off</h3>
-        </div>
-        <p>In <strong>Prompt History</strong>, open local Codex or Claude Code logs, filter sessions by project, and see the files mentioned in a conversation. Use <strong>Significant Questions</strong> to revisit the questions and answers that shaped the work.</p>
-      </article>
-    </section>
-
-    <section class="guide-section" id="guide" aria-labelledby="guide-title">
-      <div class="container section">
-        <h2 id="guide-title">Quick start</h2>
-        <ol class="guide-grid">
-          <li class="card">
-            <h3>Try the sample release</h3>
-            <p>Choose <strong>Explore Example</strong> to open Field Notes. Read its release plan, then go to <strong>Deciders</strong> and answer the question about note export.</p>
-          </li>
-          <li class="card">
-            <h3>Open your own project</h3>
-            <p>Choose <strong>File → Open Workspace</strong> and select your project folder. Use <kbd>⌘F</kbd> to search its notes or <kbd>⌘P</kbd> to jump straight to a file.</p>
-          </li>
-          <li class="card">
-            <h3>Add your conversations</h3>
-            <p>In <strong>Prompt History</strong>, add your Codex or Claude Code folder, such as <code>~/.codex</code> or <code>~/.claude</code>. Select a session to revisit its prompts and referenced files.</p>
-          </li>
-        </ol>
       </div>
     </section>
 
-    <section class="container section" id="download" aria-labelledby="download-title">
-      <h2 id="download-title">Get CTRL for macOS</h2>
-      <div class="release-grid">
-        <div class="card">
-          <h3>Download</h3>
-          <p class="requirements">macOS 14+ · Apple silicon</p>
-          <p class="release-ready">The installer is signed with Developer ID and notarized by Apple.</p>
-          <a class="button release-ready" href="./CTRL.dmg" download>Download for Mac</a>
-          <p class="release-pending">The first macOS release is being prepared. The download will appear here when it’s ready.</p>
-        </div>
-        <div class="card" id="install">
-          <h3>Install</h3>
-          <ol class="steps">
-            <li>Open <code>CTRL.dmg</code> from Downloads.</li>
-            <li>Drag <strong>CTRL</strong> into <strong>Applications</strong>.</li>
-            <li>Open <strong>CTRL</strong> from Applications and choose a workspace folder.</li>
+    <section class="sheet" id="branches" data-sheet="3" aria-labelledby="branches-title">
+      <div class="sheet-inner">
+        <h2 id="branches-title">Find the branches agents left unfinished</h2>
+        <p class="sheet-lede">In <strong>Workspace › Branches</strong>, CTRL lists every repository’s branches with who created them, how far they are behind and ahead, and the lines they change, so nothing an agent started gets forgotten.</p>
+        <div class="callout-layout">
+          <figure class="print balloon-print">
+            <span class="tape tape-top" aria-hidden="true"></span>
+            <a class="crop" href="./screenshots/branches.webp" aria-label="View the full-size Branches screenshot" style="--cx: 300; --cy: 470; --cw: 560; --ch: 330">
+              <span class="crop-inner"><img src="./screenshots/branches.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s Branches view for the Field Notes repository: seven branches with their last commit, creator, behind and ahead counts and changed lines, including a worktree branch, an upstream-gone branch, a merged branch and a stale branch">            
+              <svg class="balloons" viewBox="0 0 1600 1042" aria-hidden="true">
+                <g class="balloon"><line x1="650" y1="554" x2="742" y2="554"/><circle cx="770" cy="554" r="28"/><text x="770" y="565">1</text></g>
+                <g class="balloon"><line x1="625" y1="625" x2="702" y2="625"/><circle cx="730" cy="625" r="28"/><text x="730" y="636">2</text></g>
+                <g class="balloon"><line x1="590" y1="695" x2="692" y2="695"/><circle cx="720" cy="695" r="28"/><text x="720" y="706">3</text></g>
+                <g class="balloon"><line x1="505" y1="765" x2="692" y2="765"/><circle cx="720" cy="765" r="28"/><text x="720" y="776">4</text></g>
+              </svg></span>
+            </a>
+            <figcaption>Branches in the fictional Field Notes repository, with Claude, Codex and Dana as authors.</figcaption>
+          </figure>
+          <ol class="balloon-list">
+            <li><span class="balloon-num" aria-hidden="true">1</span><p><strong>Worktree.</strong> A branch an agent checked out in its own worktree, with the folder’s size.</p></li>
+            <li><span class="balloon-num" aria-hidden="true">2</span><p><strong>Upstream gone.</strong> The remote branch was deleted, but the local commits remain.</p></li>
+            <li><span class="balloon-num" aria-hidden="true">3</span><p><strong>Merged.</strong> Safe to delete. Select several and delete them at once.</p></li>
+            <li><span class="balloon-num" aria-hidden="true">4</span><p><strong>Behind and ahead.</strong> Three weeks old, 28 commits behind <code>main</code>, with 2 of its own that nobody merged.</p></li>
           </ol>
         </div>
       </div>
     </section>
+
+    <section class="sheet" id="history" data-sheet="4" aria-labelledby="history-title">
+      <div class="sheet-inner">
+        <h2 id="history-title">Read every file and session agents leave</h2>
+        <div class="pose-answer">
+          <div class="pose">
+            <p class="sheet-lede">Open a project folder as a workspace. CTRL reads its Markdown, text, JSON, CSV and log files, and turns links and backticked paths into a graph.</p>
+            <dl class="ledger">
+              <div><dt>Prompt History</dt><dd>Every prompt you gave Claude Code and Codex, read from <code>~/.claude</code> and <code>~/.codex</code>, with the files each session referenced.</dd></div>
+              <div><dt>Significant Questions</dt><dd>The questions and answers that shaped the work, filtered by source and project.</dd></div>
+              <div><dt>Search and summaries</dt><dd>Search by meaning and summarize documents with Apple’s on-device model or a local GGUF model. Nothing goes to a server, so both work offline.</dd></div>
+              <div><dt>Read, Write, Split</dt><dd>Edit Markdown in place with a live preview and a version history for each file.</dd></div>
+            </dl>
+          </div>
+          <figure class="print">
+            <span class="tape tape-top" aria-hidden="true"></span>
+            <a href="./screenshots/graph.webp" aria-label="View the full-size workspace graph screenshot">
+              <img src="./screenshots/graph.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s workspace graph for Field Notes: fifteen documents including a release plan, a beta checklist, decider files, an agent run log and test results, joined by sixteen links">
+            </a>
+            <figcaption>The graph of the fictional Field Notes workspace: plans, decisions, agent logs and test results.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="team" data-sheet="5" aria-labelledby="team-title">
+      <div class="sheet-inner">
+        <h2 id="team-title">Give the whole team the same workspace</h2>
+        <div class="pose-answer">
+          <div class="pose">
+            <p class="sheet-lede">Commit a <code>ctrl-settings.yaml</code> to the repository. When a teammate opens it, CTRL offers to apply the same file types, notifications and auto-tag rules.</p>
+            <div class="file-print">
+              <p class="file-name">ctrl-settings.yaml</p>
+<pre class="file-body"><code>version: 1
+workspace:
+  autoTags:
+    - folder: Decisions
+      tag: decision
+    - folder: agent-runs
+      tag: agent-run</code></pre>
+            </div>
+            <p class="after-file">Auto-tagged notes become a knowledge base that CTRL syncs to a GitHub repository with your GitHub CLI account, so decisions travel through the team’s own Git.</p>
+          </div>
+          <figure class="print">
+            <span class="tape tape-top" aria-hidden="true"></span>
+            <a class="crop" href="./screenshots/preset.webp" aria-label="View the full-size settings preset screenshot" style="--cx: 480; --cy: 350; --cw: 640; --ch: 340">
+              <span class="crop-inner"><img src="./screenshots/preset.webp" width="1600" height="1042" loading="lazy" alt="CTRL asking whether to apply the settings in ctrl-settings.yaml to the Field Notes workspace, replacing its auto-tag rules with three from the preset"></span>
+            </a>
+            <figcaption>A teammate opens the repository and CTRL offers the shared preset.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet sheet-download" id="download" data-sheet="6" aria-labelledby="download-title">
+      <div class="sheet-inner">
+        <h2 id="download-title">Get CTRL for macOS</h2>
+        <ol class="steps">
+          <li class="step">
+            <h3><span class="step-num" aria-hidden="true">1</span>Download</h3>
+            <p class="release-ready">The installer is signed with Developer ID and notarized by Apple.</p>
+            <a class="pencil-button release-ready" href="./CTRL.dmg" download>Download for Mac</a>
+            <p class="release-pending">The first macOS release is being prepared. The download will appear here when it’s ready.</p>
+            <p class="requirements">Free · macOS 14+ on Apple silicon</p>
+          </li>
+          <li class="step">
+            <h3><span class="step-num" aria-hidden="true">2</span>Install</h3>
+            <p>Open <code>CTRL.dmg</code>, drag <strong>CTRL</strong> into <strong>Applications</strong>, then open it from there.</p>
+          </li>
+          <li class="step">
+            <h3><span class="step-num" aria-hidden="true">3</span>First steps</h3>
+            <ul class="first-steps">
+              <li>Choose <strong>Explore Example</strong> to open Field Notes and answer its questions in <strong>Deciders</strong>.</li>
+              <li>Choose <strong>File › Open Workspace</strong> and pick your repository.</li>
+              <li>In <strong>Prompt History</strong>, add <code>~/.claude</code> or <code>~/.codex</code>.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer"><div class="container footer-layout"><span>CTRL for macOS</span><a href="https://github.com/viktorvsk/ctrl/releases">Release notes on GitHub</a></div></footer>
+  <footer class="pad-footer">
+    <div class="sheet-inner footer-row">
+      <span>CTRL for macOS</span>
+      <a href="https://github.com/viktorvsk/ctrl/releases">Release notes on GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>
