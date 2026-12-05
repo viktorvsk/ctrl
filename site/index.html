@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CTRL is a free macOS app for teams using Claude Code and Codex: answer agents’ questions with one key, find the branches they left unfinished, and keep their files and conversations on your Mac.">
+  <meta name="description" content="CTRL is a free macOS app for teams working with AI coding agents: answer agents’ questions with one key, find the branches they left unfinished, and keep their files and conversations on your Mac.">
   <meta name="theme-color" content="#dfecd6">
   <title>CTRL for macOS — Stay in control as AI agents do the work</title>
   <link rel="icon" href="./app-icon.png" type="image/png">
@@ -27,8 +27,8 @@
         <span class="cell-value"><span data-sheet-now>1</span> of 8</span>
       </div>
       <div class="cell cell-by">
-        <span class="cell-label">By</span>
-        <span class="cell-value">Claude Code, Codex</span>
+        <span class="cell-label">Drawn by</span>
+        <span class="cell-value">Your agents</span>
       </div>
       <div class="cell cell-checked">
         <span class="cell-label">Checked by you</span>
@@ -51,7 +51,7 @@
       <div class="sheet-inner hero-grid">
         <div class="hero-copy">
           <h1 id="title"><span class="h1-main">Stay in control</span> <span class="h1-sub">as AI agents do the work</span></h1>
-          <p class="lede">Claude Code and Codex leave questions, branches, sessions and text files across your repositories. CTRL keeps them in one workspace on your Mac, where you read, decide and answer with one key, even on a flight.</p>
+          <p class="lede">AI agents leave questions, branches, sessions and text files across your repositories. CTRL keeps them in one workspace on your Mac, where you read, decide and answer with one key, even on a flight.</p>
           <div class="hero-actions">
             <a class="pencil-button release-ready" href="./CTRL.dmg" download>Download for Mac</a>
             <a class="pencil-button release-pending" href="#download">Get CTRL</a>
@@ -85,7 +85,7 @@
           <div class="pose">
             <div class="file-print">
               <p class="file-name">plans/storage.decider.yml</p>
-<pre class="file-body"><code><span class="y-c"># Written by Codex while fixing upload retry.</span>
+<pre class="file-body"><code><span class="y-c"># Written by an agent while fixing upload retry.</span>
 title: Storage migration
 questions:
   - id: migration-window
@@ -133,7 +133,7 @@ questions:
                 <g class="balloon"><line x1="505" y1="765" x2="692" y2="765"/><circle cx="720" cy="765" r="28"/><text x="720" y="776">4</text></g>
               </svg></span>
             </a>
-            <figcaption>Branches in the fictional Field Notes repository, with Claude, Codex and Dana as authors.</figcaption>
+            <figcaption>Branches in the fictional Field Notes repository, started by agents and by Dana.</figcaption>
           </figure>
           <ol class="balloon-list">
             <li><span class="balloon-num" aria-hidden="true">1</span><p><strong>Worktree.</strong> A branch an agent checked out in its own worktree, with the folder’s size.</p></li>
@@ -148,21 +148,22 @@ questions:
     <section class="sheet" id="history" data-sheet="4" aria-labelledby="history-title">
       <div class="sheet-inner">
         <h2 id="history-title">Review everything you asked your agents</h2>
-        <p class="sheet-lede">CTRL reads every Claude Code and Codex session from <code>~/.claude</code> and <code>~/.codex</code> on your Mac. Browse them by project, reread a prompt next to the reply it got, and see which files each session touched.</p>
+        <p class="sheet-lede">CTRL reads every agent session saved on your Mac in <code>~/.claude</code> and <code>~/.codex</code>, so last week’s reasoning is still there when a branch or a decision needs it.</p>
         <div class="pose-answer">
           <dl class="ledger">
-            <div><dt>History</dt><dd>Every session across your projects, newest first, with its prompts in order and the conversation that followed each one.</dd></div>
-            <div><dt>Questions</dt><dd>The questions you asked agents, picked out of those sessions, so a decision made in a chat last week is one search away.</dd></div>
-            <div><dt>Likely answers</dt><dd>A local model finds the reply that answered each question and marks it in pencil for you to check.</dd></div>
+            <div><dt>Sessions</dt><dd>Every session across your projects, newest first, with its prompts in order and the conversation that followed each one.</dd></div>
+            <div><dt>Sources</dt><dd>Add <code>~/.claude</code> or <code>~/.codex</code> once, then filter sessions by source and project or search your prompts.</dd></div>
+            <div><dt>Files touched</dt><dd>Each session lists the files it referenced, and each document shows the sessions that mention it.</dd></div>
           </dl>
           <figure class="print">
             <span class="tape tape-top" aria-hidden="true"></span>
             <a class="crop" href="./screenshots/history.webp" aria-label="View the full-size History screenshot" style="--cx: 740; --cy: 70; --cw: 860; --ch: 440">
-              <span class="crop-inner"><img src="./screenshots/history.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s History view: five Claude Code and Codex sessions from the Field Notes workspace, the Storage adapter for notes session with its five prompts, and the selected prompt asking whether plans/old-sync.md is safe to delete, with Claude Code’s reply that Notes/Search.md still links to it"></span>
+              <span class="crop-inner"><img src="./screenshots/history.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s History view: five agent sessions from the Field Notes workspace, the Storage adapter for notes session with its five prompts, and the selected prompt asking whether plans/old-sync.md is safe to delete, with the agent’s reply that Notes/Search.md still links to it"></span>
             </a>
-            <figcaption>A Claude Code session from the fictional Field Notes workspace, prompt by prompt.</figcaption>
+            <figcaption>An agent session from the fictional Field Notes workspace, prompt by prompt.</figcaption>
           </figure>
         </div>
+        <h3 class="sub-title">Find the questions that shaped the work</h3>
         <div class="callout-layout callout-wide">
           <figure class="print">
             <span class="tape tape-top" aria-hidden="true"></span>
@@ -171,7 +172,11 @@ questions:
             </a>
             <figcaption>Questions, with the likely answer outlined in pencil.</figcaption>
           </figure>
-          <p class="callout-note">Press <strong>Find Questions</strong> and <strong>Find Answers</strong> to run the local model over your sessions. Nothing leaves your Mac, and a pencilled answer stays a suggestion until you read it.</p>
+          <dl class="ledger">
+            <div><dt>Find Questions</dt><dd>The local model reads your sessions and lists the questions worth keeping. Nothing leaves your Mac.</dd></div>
+            <div><dt>Find Answers</dt><dd>It then marks the reply that answered each one. A pencilled answer stays a suggestion until you read it.</dd></div>
+            <div><dt>Jump to Answer</dt><dd>Opens the conversation at that reply, with the prompts around it.</dd></div>
+          </dl>
         </div>
       </div>
     </section>
@@ -204,7 +209,11 @@ questions:
             </a>
             <figcaption>The graph of the fictional Field Notes workspace: plans, decisions, agent logs and test results.</figcaption>
           </figure>
-          <p class="callout-note">Agents cite files as links and backticked paths. CTRL turns both into connections, so <strong>Graph</strong> shows which plan points to which decision, log and checklist, and which notes nothing points to.</p>
+          <dl class="ledger">
+            <div><dt>Links and paths</dt><dd>Agents cite files as Markdown links and backticked paths. CTRL turns both into connections.</dd></div>
+            <div><dt>Graph</dt><dd>See which plan points to which decision, log and checklist, and which notes nothing points to.</dd></div>
+            <div><dt>Linked from</dt><dd>Every document lists the files it links to and the files that link to it.</dd></div>
+          </dl>
         </div>
       </div>
     </section>
@@ -228,7 +237,7 @@ questions:
           <div class="flight-col flight-col-wait">
             <h3 class="flight-title">Waits for the network</h3>
             <ul class="flight-list flight-list-wait">
-              <li><strong>Your agents.</strong> Claude Code and Codex call their cloud models.</li>
+              <li><strong>Your agents.</strong> Coding agents call their models in the cloud.</li>
               <li><strong>Knowledge sync.</strong> Your notes reach GitHub once you’re back online.</li>
             </ul>
             <p class="flight-note">Apple-model summaries need macOS 26 with Apple Intelligence. Local GGUF models work on macOS 14 and later. CTRL never downloads model weights.</p>

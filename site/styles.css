@@ -237,7 +237,9 @@ kbd {
 .sheet {
   position: relative;
   padding-block: clamp(64px, 9vw, 112px);
-  scroll-margin-top: var(--header-h);
+  /* html's scroll-padding already clears the sticky header; pull the sheet up by its own top
+     padding so a tab lands on the heading, not on the empty margin above it. */
+  scroll-margin-top: calc(32px - clamp(64px, 9vw, 112px));
 }
 .sheet + .sheet { border-top: 2px dashed rgba(31, 42, 35, 0.32); }
 
@@ -542,8 +544,9 @@ h2 {
   text-transform: uppercase;
 }
 
-.callout-wide { margin-top: clamp(40px, 5vw, 64px); }
-.callout-note { max-width: 34ch; margin: 0; font-size: 1.0625rem; }
+/* A figure with its notes beside it: notes start level with the print, as ruled ledger rows. */
+.callout-wide { align-items: start; }
+.sub-title + .callout-wide { margin-top: 0; }
 
 .ledger-row {
   display: grid;
@@ -662,7 +665,7 @@ h2 {
   .ledger-row { grid-template-columns: minmax(0, 1fr); }
   .ledger-row > div { border-bottom: 0; }
   .ledger-row > div:last-child { border-bottom: 1.5px solid rgba(31, 42, 35, 0.3); }
-  .callout-note { max-width: 62ch; }
+
   .print-hero { transform: rotate(0.6deg); max-width: 880px; }
   .pose-answer > .print, .callout-layout > .print { max-width: 960px; }
   .red-check { left: -48px; width: 40px; height: 40px; margin-top: -22px; }
