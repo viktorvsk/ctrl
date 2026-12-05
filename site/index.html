@@ -16,34 +16,21 @@
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="pad-header">
-    <div class="header-block">
-      <a class="cell cell-project" href="#top">
-        <span class="cell-label">Project</span>
-        <span class="cell-value"><img src="./app-icon.png" width="28" height="28" alt="">CTRL<span class="for-mac"> for macOS</span></span>
-      </a>
-      <div class="cell cell-sheet" aria-hidden="true">
-        <span class="cell-label">Sheet</span>
-        <span class="cell-value"><span data-sheet-now>1</span> of 8</span>
-      </div>
-      <div class="cell cell-by">
-        <span class="cell-label">Drawn by</span>
-        <span class="cell-value">Your agents</span>
-      </div>
-      <div class="cell cell-checked">
-        <span class="cell-label">Checked by you</span>
-        <a class="cell-action release-ready" href="./CTRL.dmg" download>Download for Mac</a>
-        <a class="cell-action release-pending" href="#download">Get CTRL</a>
-      </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top"><img src="./app-icon.png" width="28" height="28" alt="">CTRL<span class="brand-note"> for macOS</span></a>
+      <nav class="section-nav" aria-label="Sections">
+        <a href="#markdown">Markdown</a>
+        <a href="#decisions">Decisions</a>
+        <a href="#branches">Branches</a>
+        <a href="#history">History</a>
+        <a href="#questions">Questions</a>
+        <a href="#offline">Offline</a>
+        <a href="#team">Team</a>
+      </nav>
+      <a class="header-cta release-ready" href="./CTRL.dmg" download>Download for Mac</a>
+      <a class="header-cta release-pending" href="#download">Get CTRL</a>
     </div>
-    <nav class="sheet-tabs" aria-label="Sheets">
-      <a href="#deciders">Deciders</a>
-      <a href="#branches">Branches</a>
-      <a href="#history">History</a>
-      <a href="#files">Files</a>
-      <a href="#offline">Offline</a>
-      <a href="#team">Team</a>
-    </nav>
   </header>
 
   <main id="main">
@@ -65,8 +52,6 @@
           <p class="requirements">macOS 14+ on Apple silicon</p>
         </div>
         <figure class="print print-hero" id="tour">
-          <span class="tape tape-left" aria-hidden="true"></span>
-          <span class="tape tape-right" aria-hidden="true"></span>
           <video class="hero-video" muted loop playsinline preload="metadata" poster="./video/ctrl-hero-poster.jpg" width="1280" height="720" aria-describedby="hero-caption">
             <source src="./video/ctrl-hero-loop.webm" type='video/webm; codecs="av01.0.05M.08"'>
             <source src="./video/ctrl-hero-loop.mp4" type='video/mp4; codecs="avc1.640028"'>
@@ -77,10 +62,45 @@
       </div>
     </section>
 
-    <section class="sheet" id="deciders" data-sheet="2" aria-labelledby="deciders-title">
+    <section class="sheet" id="markdown" data-sheet="2" aria-labelledby="markdown-title">
       <div class="sheet-inner">
-        <h2 id="deciders-title">Answer an agent’s question with one key</h2>
-        <p class="sheet-lede">Agents leave questions as <code>.decider.yml</code> files in the repository. In <strong>Deciders</strong> you compare the options, press <kbd>1</kbd> or <kbd>2</kbd>, and CTRL writes your answer back into the same file for the agent to read.</p>
+        <h2 id="markdown-title">Markdown is the new code</h2>
+        <p class="sheet-lede">Agents write plans, decisions, checklists and run logs as text, and that text now steers the work. Open a folder or repository as a workspace: CTRL lists its Markdown files with their token counts, adds TXT, YAML, JSON, CSV and log files when you turn them on, and leaves source code to your editor.</p>
+        <div class="pose-answer">
+          <dl class="ledger">
+            <div><dt>Read</dt><dd>A clean reading view for Markdown, with links you can follow between files.</dd></div>
+            <div><dt>Write</dt><dd>A syntax-coloured editor. Save with <kbd>⌘S</kbd>; CTRL notices when an agent changed the file first.</dd></div>
+            <div><dt>Split</dt><dd>The source on the left and the live preview on the right.</dd></div>
+            <div><dt>Versions</dt><dd>Up to 20 saved versions of each file, kept on your Mac. Preview one and restore it.</dd></div>
+          </dl>
+          <figure class="print">
+            <a class="crop" href="./screenshots/split.webp" aria-label="View the full-size Split mode screenshot" style="--cx: 330; --cy: 70; --cw: 1270; --ch: 680">
+              <span class="crop-inner"><img src="./screenshots/split.webp" width="1600" height="1042" loading="lazy" alt="CTRL in Split mode on Projects/Release Plan.md: the Markdown source with coloured headings and links on the left, and the rendered release plan with its checklist on the right"></span>
+            </a>
+            <figcaption>The release plan from Field Notes in Split mode.</figcaption>
+          </figure>
+        </div>
+        <h3 class="sub-title">Follow the links agents leave</h3>
+        <div class="callout-layout callout-wide">
+          <figure class="print">
+            <a href="./screenshots/graph.webp" aria-label="View the full-size workspace graph screenshot">
+              <img src="./screenshots/graph.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s workspace graph for Field Notes: fifteen documents including a release plan, a beta checklist, decider files, an agent run log and test results, joined by sixteen links">
+            </a>
+            <figcaption>The graph of the fictional Field Notes workspace: plans, decisions, agent logs and test results.</figcaption>
+          </figure>
+          <dl class="ledger">
+            <div><dt>Links and paths</dt><dd>Agents cite files as Markdown links and backticked paths. CTRL turns both into connections.</dd></div>
+            <div><dt>Graph</dt><dd>See which plan points to which decision, log and checklist, and which notes nothing points to.</dd></div>
+            <div><dt>Linked from</dt><dd>Every document lists the files it links to and the files that link to it.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="decisions" data-sheet="3" aria-labelledby="decisions-title">
+      <div class="sheet-inner">
+        <h2 id="decisions-title">Make decisions asynchronously without forgetting about them</h2>
+        <p class="sheet-lede">An agent that needs your call writes it down as a <code>.decider.yml</code> file and keeps working. <strong>Deciders</strong> collects every open question across the workspace, shows the count on the Dock icon and can notify you, so a decision waits for you instead of scrolling away in a chat. When you get to it, press <kbd>1</kbd> or <kbd>2</kbd>: CTRL writes your answer and the time into the same file for the agent to read.</p>
         <div class="pose-answer">
           <div class="pose">
             <div class="file-print">
@@ -107,7 +127,6 @@ questions:
             </div>
           </div>
           <figure class="print">
-            <span class="tape tape-top" aria-hidden="true"></span>
             <a class="crop" href="./screenshots/deciders.webp" aria-label="View the full-size Deciders screenshot" style="--cx: 1104; --cy: 280; --cw: 435; --ch: 500">
               <span class="crop-inner"><img src="./screenshots/deciders.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s Deciders view of plans/storage.decider.yml: the question “Where should unsynced notes live during the storage migration?” with the recommended option to keep a separate local queue, the option to write directly to the new store, and fields for a custom answer and a note for the agent"></span>
             </a>
@@ -117,13 +136,12 @@ questions:
       </div>
     </section>
 
-    <section class="sheet" id="branches" data-sheet="3" aria-labelledby="branches-title">
+    <section class="sheet" id="branches" data-sheet="4" aria-labelledby="branches-title">
       <div class="sheet-inner">
-        <h2 id="branches-title">Find the work agents left unfinished</h2>
+        <h2 id="branches-title">Review branches agents never finished</h2>
         <p class="sheet-lede">Agents start branches and worktrees, then move on to the next task. <strong>Workspace › Branches</strong> lists every repository in the workspace with who created each branch, how far it is behind and ahead, and the lines it changes, so you can finish, merge or delete what an agent started.</p>
         <div class="callout-layout">
           <figure class="print balloon-print">
-            <span class="tape tape-top" aria-hidden="true"></span>
             <a class="crop" href="./screenshots/branches.webp" aria-label="View the full-size Branches screenshot" style="--cx: 300; --cy: 470; --cw: 560; --ch: 330">
               <span class="crop-inner"><img src="./screenshots/branches.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s Branches view for the Field Notes repository: seven branches with their last commit, creator, behind and ahead counts and changed lines, including a worktree branch, an upstream-gone branch, a merged branch and a stale branch">            
               <svg class="balloons" viewBox="0 0 1600 1042" aria-hidden="true">
@@ -145,9 +163,9 @@ questions:
       </div>
     </section>
 
-    <section class="sheet" id="history" data-sheet="4" aria-labelledby="history-title">
+    <section class="sheet" id="history" data-sheet="5" aria-labelledby="history-title">
       <div class="sheet-inner">
-        <h2 id="history-title">Review everything you asked your agents</h2>
+        <h2 id="history-title">Explore entire conversation history with your agents</h2>
         <p class="sheet-lede">CTRL reads every agent session saved on your Mac in <code>~/.claude</code> and <code>~/.codex</code>, so last week’s reasoning is still there when a branch or a decision needs it.</p>
         <div class="pose-answer">
           <dl class="ledger">
@@ -156,72 +174,42 @@ questions:
             <div><dt>Files touched</dt><dd>Each session lists the files it referenced, and each document shows the sessions that mention it.</dd></div>
           </dl>
           <figure class="print">
-            <span class="tape tape-top" aria-hidden="true"></span>
             <a class="crop" href="./screenshots/history.webp" aria-label="View the full-size History screenshot" style="--cx: 740; --cy: 70; --cw: 860; --ch: 440">
               <span class="crop-inner"><img src="./screenshots/history.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s History view: five agent sessions from the Field Notes workspace, the Storage adapter for notes session with its five prompts, and the selected prompt asking whether plans/old-sync.md is safe to delete, with the agent’s reply that Notes/Search.md still links to it"></span>
             </a>
             <figcaption>An agent session from the fictional Field Notes workspace, prompt by prompt.</figcaption>
           </figure>
         </div>
-        <h3 class="sub-title">Find the questions that shaped the work</h3>
-        <div class="callout-layout callout-wide">
-          <figure class="print">
-            <span class="tape tape-top" aria-hidden="true"></span>
-            <a class="crop" href="./screenshots/questions.webp" aria-label="View the full-size Questions screenshot" style="--cx: 330; --cy: 60; --cw: 1270; --ch: 400">
-              <span class="crop-inner"><img src="./screenshots/questions.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s Questions view: four questions found in agent sessions, the selected question “Why does the vector clock reset after a restart?” and the likely answer, outlined in dashed pencil and labelled as found by the local model"></span>
-            </a>
-            <figcaption>Questions, with the likely answer outlined in pencil.</figcaption>
-          </figure>
-          <dl class="ledger">
-            <div><dt>Find Questions</dt><dd>The local model reads your sessions and lists the questions worth keeping. Nothing leaves your Mac.</dd></div>
-            <div><dt>Find Answers</dt><dd>It then marks the reply that answered each one. A pencilled answer stays a suggestion until you read it.</dd></div>
-            <div><dt>Jump to Answer</dt><dd>Opens the conversation at that reply, with the prompts around it.</dd></div>
-          </dl>
-        </div>
       </div>
     </section>
 
-    <section class="sheet" id="files" data-sheet="5" aria-labelledby="files-title">
+    <section class="sheet" id="questions" data-sheet="6" aria-labelledby="questions-title">
       <div class="sheet-inner">
-        <h2 id="files-title">Markdown is the new code</h2>
-        <p class="sheet-lede">Agents write plans, decisions, checklists and run logs as text, and that text now steers the work. Open a folder or repository as a workspace: CTRL lists its Markdown files with their token counts, adds TXT, YAML, JSON, CSV and log files when you turn them on, and leaves source code to your editor.</p>
-        <div class="pose-answer">
-          <dl class="ledger">
-            <div><dt>Read</dt><dd>A clean reading view for Markdown, with links you can follow between files.</dd></div>
-            <div><dt>Write</dt><dd>A syntax-coloured editor. Save with <kbd>⌘S</kbd>; CTRL notices when an agent changed the file first.</dd></div>
-            <div><dt>Split</dt><dd>The source on the left and the live preview on the right.</dd></div>
-            <div><dt>Versions</dt><dd>Up to 20 saved versions of each file, kept on your Mac. Preview one and restore it.</dd></div>
-          </dl>
-          <figure class="print">
-            <span class="tape tape-top" aria-hidden="true"></span>
-            <a class="crop" href="./screenshots/split.webp" aria-label="View the full-size Split mode screenshot" style="--cx: 330; --cy: 70; --cw: 1270; --ch: 680">
-              <span class="crop-inner"><img src="./screenshots/split.webp" width="1600" height="1042" loading="lazy" alt="CTRL in Split mode on Projects/Release Plan.md: the Markdown source with coloured headings and links on the left, and the rendered release plan with its checklist on the right"></span>
-            </a>
-            <figcaption>The release plan from Field Notes in Split mode.</figcaption>
-          </figure>
-        </div>
-        <h3 class="sub-title">Follow the links agents leave</h3>
-        <div class="callout-layout callout-wide">
-          <figure class="print">
-            <span class="tape tape-top" aria-hidden="true"></span>
-            <a href="./screenshots/graph.webp" aria-label="View the full-size workspace graph screenshot">
-              <img src="./screenshots/graph.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s workspace graph for Field Notes: fifteen documents including a release plan, a beta checklist, decider files, an agent run log and test results, joined by sixteen links">
-            </a>
-            <figcaption>The graph of the fictional Field Notes workspace: plans, decisions, agent logs and test results.</figcaption>
-          </figure>
-          <dl class="ledger">
-            <div><dt>Links and paths</dt><dd>Agents cite files as Markdown links and backticked paths. CTRL turns both into connections.</dd></div>
-            <div><dt>Graph</dt><dd>See which plan points to which decision, log and checklist, and which notes nothing points to.</dd></div>
-            <div><dt>Linked from</dt><dd>Every document lists the files it links to and the files that link to it.</dd></div>
-          </dl>
-        </div>
+        <h2 id="questions-title">Track significant questions</h2>
+        <p class="sheet-lede">The questions you asked an agent are where you learned how the code works: why the runner sits inside the adapter, what a constant does, what reads a clock back after a restart. <strong>Questions</strong> finds them across all your sessions and keeps them with the answers, so the reasoning is still there when you need it again.</p>
+        <figure class="print print-wide">
+          <a class="crop" href="./screenshots/questions.webp" aria-label="View the full-size Questions screenshot" style="--cx: 330; --cy: 60; --cw: 1270; --ch: 400">
+            <span class="crop-inner"><img src="./screenshots/questions.webp" width="1600" height="1042" loading="lazy" alt="CTRL’s Questions view: four questions found in agent sessions, the selected question “Why does the vector clock reset after a restart?” and the likely answer, outlined in dashed pencil and labelled as found by the local model"></span>
+          </a>
+          <figcaption>Questions from the fictional Field Notes workspace, with the likely answer outlined in pencil.</figcaption>
+        </figure>
+        <dl class="ledger ledger-row ledger-row-4">
+          <div><dt>Find</dt><dd>The local model reads your prompts and keeps the ones where you asked why or how, or said you were confused. Nothing leaves your Mac.</dd></div>
+          <div><dt>Answer</dt><dd><strong>Find Answers</strong> marks the reply that answered each question. <strong>Jump to Answer</strong> opens the conversation at that reply.</dd></div>
+          <div><dt>Rate and note</dt><dd>Give a question a significance from 0 to 100, add a private note and tags, or dismiss it.</dd></div>
+          <div><dt>Filter</dt><dd>Narrow the list by source, project, answer status, significance or tag, and search the questions.</dd></div>
+        </dl>
       </div>
     </section>
-
-    <section class="sheet" id="offline" data-sheet="6" aria-labelledby="offline-title">
+    <section class="sheet" id="offline" data-sheet="7" aria-labelledby="offline-title">
       <div class="sheet-inner">
-        <h2 id="offline-title">Keep working on a flight</h2>
+        <h2 id="offline-title">Work offline, use local models</h2>
         <p class="sheet-lede">CTRL needs no account and no server. Search, summaries and history run on your Mac, so a flight, a train or a dropped connection doesn’t stop the review.</p>
+        <dl class="ledger ledger-row ledger-offline">
+          <div><dt>Summaries</dt><dd>Summarize any document from its toolbar. The summary is written on this Mac, from the current text.</dd></div>
+          <div><dt>Likely answers</dt><dd>The same model finds significant questions and the replies that answered them.</dd></div>
+          <div><dt>Your model</dt><dd>Apple’s on-device model, or a GGUF model file you already have. CTRL never downloads model weights.</dd></div>
+        </dl>
         <div class="flight-sheet">
           <div class="flight-col">
             <h3 class="flight-title">Works with Wi-Fi off</h3>
@@ -230,7 +218,7 @@ questions:
               <li><strong>Branches.</strong> Read from your local Git repositories.</li>
               <li><strong>History and Questions.</strong> Read from <code>~/.claude</code> and <code>~/.codex</code>.</li>
               <li><strong>Search by meaning.</strong> Apple’s on-device sentence embeddings, with keyword and filename matches.</li>
-              <li><strong>Summaries and likely answers.</strong> Apple’s on-device model, or a GGUF model file you already have.</li>
+              <li><strong>Summaries and likely answers.</strong> The local model you chose above.</li>
               <li><strong>Read, Write, Split and Versions.</strong> Plain files on your disk.</li>
             </ul>
           </div>
@@ -240,15 +228,15 @@ questions:
               <li><strong>Your agents.</strong> Coding agents call their models in the cloud.</li>
               <li><strong>Knowledge sync.</strong> Your notes reach GitHub once you’re back online.</li>
             </ul>
-            <p class="flight-note">Apple-model summaries need macOS 26 with Apple Intelligence. Local GGUF models work on macOS 14 and later. CTRL never downloads model weights.</p>
+            <p class="flight-note">Apple-model summaries need macOS 26 with Apple Intelligence. Local GGUF models work on macOS 14 and later.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="sheet" id="team" data-sheet="7" aria-labelledby="team-title">
+    <section class="sheet" id="team" data-sheet="8" aria-labelledby="team-title">
       <div class="sheet-inner">
-        <h2 id="team-title">Share one knowledge base and one setup</h2>
+        <h2 id="team-title">Share knowledge with the team</h2>
         <p class="sheet-lede">Agents write a lot; a knowledge base is what people choose to keep. Write decisions, conventions and runbooks in folders the team agrees on, and CTRL shares them through your own Git.</p>
         <dl class="ledger ledger-row">
           <div><dt>Auto tags</dt><dd>Folder names become tags: every note under <code>Decisions/</code> is a <em>decision</em>, wherever the folder sits.</dd></div>
@@ -271,7 +259,6 @@ workspace:
             </div>
           </div>
           <figure class="print">
-            <span class="tape tape-top" aria-hidden="true"></span>
             <a class="crop" href="./screenshots/preset.webp" aria-label="View the full-size settings preset screenshot" style="--cx: 480; --cy: 350; --cw: 640; --ch: 340">
               <span class="crop-inner"><img src="./screenshots/preset.webp" width="1600" height="1042" loading="lazy" alt="CTRL asking whether to apply the settings in ctrl-settings.yaml to the Field Notes workspace, replacing its auto-tag rules with three from the preset"></span>
             </a>
@@ -281,7 +268,7 @@ workspace:
       </div>
     </section>
 
-    <section class="sheet sheet-download" id="download" data-sheet="8" aria-labelledby="download-title">
+    <section class="sheet sheet-download" id="download" data-sheet="9" aria-labelledby="download-title">
       <div class="sheet-inner">
         <h2 id="download-title">Get CTRL for macOS</h2>
         <ol class="steps">

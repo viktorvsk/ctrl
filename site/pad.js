@@ -4,20 +4,18 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   // Header shadow once the page scrolls under it.
-  const header = document.querySelector(".pad-header");
+  const header = document.querySelector(".site-header");
   const updateStuck = () => header.classList.toggle("is-stuck", window.scrollY > 4);
   window.addEventListener("scroll", updateStuck, { passive: true });
   updateStuck();
 
-  // Live sheet number and the current tab.
-  const sheetNow = document.querySelector("[data-sheet-now]");
-  const tabs = [...document.querySelectorAll(".sheet-tabs a")];
+  // The current section in the header.
+  const tabs = [...document.querySelectorAll(".section-nav a")];
   const sheets = [...document.querySelectorAll("[data-sheet]")];
   const sheetObserver = new IntersectionObserver((entries) => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
       const sheet = entry.target;
-      sheetNow.textContent = sheet.dataset.sheet;
       for (const tab of tabs) {
         if (tab.getAttribute("href") === `#${sheet.id}`) tab.setAttribute("aria-current", "true");
         else tab.removeAttribute("aria-current");
@@ -76,7 +74,7 @@
   });
 
   // Deciders: answer the example file with one key.
-  const deciders = document.querySelector("#deciders");
+  const deciders = document.querySelector("#decisions");
   const options = [...deciders.querySelectorAll("[data-answer]")];
   const answerValue = deciders.querySelector("[data-answer-value]");
   const answerTime = deciders.querySelector("[data-answer-time]");
