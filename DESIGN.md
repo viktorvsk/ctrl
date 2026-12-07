@@ -153,7 +153,7 @@ Seven chapters, in this order, each with its own nav link:
 | Branches | Review branches agents never finished | Branches screenshot with numbered balloons keyed to a list |
 | History | Explore entire conversation history with your agents | Sessions/Sources/Files touched ledger beside the History screenshot |
 | Questions | Track significant questions | Full-width Questions screenshot over a four-column ledger: Find, Answer, Rate and note, Filter |
-| Offline | Work offline, use local models | A three-column ledger (Summaries, Likely answers, Your model) over the Wi-Fi off checklist panel |
+| Offline | Work offline, use local models | A four-column ledger (Summaries, Likely answers, Ask about a card, Your model) over the Wi-Fi off checklist panel |
 | Team | Share knowledge with the team | Auto tags/Knowledge Base/Sync ledger; sub-title "Give everyone the same workspace" with `ctrl-settings.yaml` and the preset screenshot |
 
 The hero opens the page and "Get CTRL for macOS" closes it. Headings are the user's chapter titles verbatim; nav labels are one word.
