@@ -21,7 +21,7 @@ Lead promise (confirmed): **Stay in control as AI agents do the work.** CTRL is 
 - **Deciders:** agents leave questions as files in the repo; you answer with one key and CTRL writes the answer back into the file for the agent to read.
 - **Branches:** finds branches agents left unfinished (not merged, stale, upstream gone, worktrees) with behind/ahead and changed lines.
 - **History and Questions:** searchable Claude Code and Codex conversations from `~/.claude` and `~/.codex`, and the significant questions and answers in them.
-- **Local intelligence:** semantic search and document summaries run on the Mac with Apple's on-device model or a local GGUF model; no remote fallback.
+- **Local intelligence, cloud when wanted:** semantic search runs on the Mac. Summaries, Improve and questions use Apple's on-device model (one switch, on by default) or any OpenAI-compatible endpoint: a server the user runs on the Mac (LM Studio, Ollama, llama.cpp), which keeps text local and works offline, or a cloud model for more capability. Settings shows "Stays on this Mac" only for endpoints on the Mac. No remote fallback; CTRL never downloads weights.
 - **Team sharing through Git:** auto-tagged notes form a knowledge base synced to a GitHub repository; a `ctrl-settings.yaml` preset in a repo gives the whole team the same workspace settings.
 
 ## Operating Context
@@ -31,8 +31,8 @@ Teams run Claude Code and Codex against their repositories. Agents write plans, 
 ## Capabilities and Constraints
 
 - macOS 14+ on Apple silicon. Distributed as a signed, notarized `CTRL.dmg` from the GitHub release; the download site is static HTML/CSS on GitHub Pages (`viktorvsk/ctrl`), with the release state switched by the Pages workflow (`data-release`).
-- Apple-model summaries need macOS 26+ with Apple Intelligence; local GGUF models do not.
-- Claims the page may state (confirmed): **free to download**, **runs locally with no CTRL account**, **search, summaries and history work offline**.
+- Apple-model summaries need macOS 26+ with Apple Intelligence; an endpoint works on macOS 14+. Users install their own model server before going offline.
+- Claims the page may state (confirmed): **free to download**, **runs locally with no CTRL account**, **search, summaries and history work offline**, **cloud models can be used instead of a local model**.
 - Not confirmed, must not be claimed: open source, pricing, team/enterprise plans, user counts.
 
 ## Brand Commitments

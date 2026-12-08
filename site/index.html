@@ -194,7 +194,7 @@ questions:
           <figcaption>Questions from the fictional Field Notes workspace, with the likely answer outlined in pencil.</figcaption>
         </figure>
         <dl class="ledger ledger-row ledger-row-4">
-          <div><dt>Find</dt><dd>The local model reads your prompts and keeps the ones where you asked why or how, or said you were confused. Nothing leaves your Mac.</dd></div>
+          <div><dt>Find</dt><dd>Your model reads your prompts and keeps the ones where you asked why or how, or said you were confused. With a model on your Mac, nothing leaves it.</dd></div>
           <div><dt>Answer</dt><dd><strong>Find Answers</strong> marks the reply that answered each question. <strong>Jump to Answer</strong> opens the conversation at that reply.</dd></div>
           <div><dt>Rate and note</dt><dd>Give a question a significance from 0 to 100, add a private note and tags, or dismiss it.</dd></div>
           <div><dt>Filter</dt><dd>Narrow the list by source, project, answer status, significance or tag, and search the questions.</dd></div>
@@ -204,12 +204,12 @@ questions:
     <section class="sheet" id="offline" data-sheet="7" aria-labelledby="offline-title">
       <div class="sheet-inner">
         <h2 id="offline-title">Work offline, use local models</h2>
-        <p class="sheet-lede">CTRL needs no account and no server. Search, summaries and history run on your Mac, so a flight, a train or a dropped connection doesn’t stop the review.</p>
+        <p class="sheet-lede">CTRL needs no account and no server. Search, summaries and history run on your Mac, so a flight, a train or a dropped connection doesn’t stop the review. When you want a larger model than your Mac can hold, point CTRL at a cloud model instead.</p>
         <dl class="ledger ledger-row ledger-row-4 ledger-offline">
           <div><dt>Summaries</dt><dd>Summarize any document from its toolbar. The summary is written on this Mac, from the current text.</dd></div>
           <div><dt>Likely answers</dt><dd>The same model finds significant questions and the replies that answered them.</dd></div>
-          <div><dt>Ask about a card</dt><dd>Ask the local model about any decider card. It can read files in your workspace to answer, and it changes nothing. Each card keeps its own thread.</dd></div>
-          <div><dt>Your model</dt><dd>Apple’s on-device model, or a GGUF model file you already have. CTRL never downloads model weights.</dd></div>
+          <div><dt>Ask about a card</dt><dd>Ask your model about any decider card. It can read files in your workspace to answer, and it changes nothing. Each card keeps its own thread.</dd></div>
+          <div><dt>Your model</dt><dd>Apple’s on-device model with one switch. Or any OpenAI-compatible endpoint: LM Studio, Ollama or llama.cpp on your Mac, or a cloud model. Settings shows whether your text stays on this Mac.</dd></div>
         </dl>
         <div class="flight-sheet">
           <div class="flight-col">
@@ -219,7 +219,7 @@ questions:
               <li><strong>Branches.</strong> Read from your local Git repositories.</li>
               <li><strong>History and Questions.</strong> Read from <code>~/.claude</code> and <code>~/.codex</code>.</li>
               <li><strong>Search by meaning.</strong> Apple’s on-device sentence embeddings, with keyword and filename matches.</li>
-              <li><strong>Summaries, likely answers and card questions.</strong> The local model you chose above.</li>
+              <li><strong>Summaries, likely answers and card questions.</strong> Apple’s model, or a model server running on your Mac.</li>
               <li><strong>Read, Write, Split and Versions.</strong> Plain files on your disk.</li>
             </ul>
           </div>
@@ -228,8 +228,9 @@ questions:
             <ul class="flight-list flight-list-wait">
               <li><strong>Your agents.</strong> Coding agents call their models in the cloud.</li>
               <li><strong>Knowledge sync.</strong> Your notes reach GitHub once you’re back online.</li>
+              <li><strong>Cloud models.</strong> If you chose one, summaries and questions resume when you’re back online.</li>
             </ul>
-            <p class="flight-note">Apple-model summaries need macOS 26 with Apple Intelligence. Local GGUF models work on macOS 14 and later.</p>
+            <p class="flight-note">Apple’s model needs macOS 26 with Apple Intelligence. Your own model server works on macOS 14 and later; install it and download a model before you go offline.</p>
           </div>
         </div>
       </div>
