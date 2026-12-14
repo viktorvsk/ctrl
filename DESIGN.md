@@ -151,7 +151,7 @@ Seven chapters, in this order, each with its own nav link:
 | Markdown | Markdown is the new code | Read/Write/Split/Versions ledger beside the Split screenshot; sub-title "Follow the links agents leave" with the graph |
 | Decisions | Make decisions asynchronously without forgetting about them | The `.decider.yml` file and the one-key answer pad beside the Deciders screenshot |
 | Branches | Review branches agents never finished | Branches screenshot with numbered balloons keyed to a list |
-| History | Explore entire conversation history with your agents | Sessions/Sources/Files touched ledger beside the History screenshot |
+| History | Explore entire conversation history with your agents | Sessions/Sources/Files touched ledger beside the History screenshot; sub-title "Keep sessions after agents delete them" with a four-column archive ledger |
 | Questions | Track significant questions | Full-width Questions screenshot over a four-column ledger: Find, Answer, Rate and note, Filter |
 | Offline | Work offline, use local models | A four-column ledger (Summaries, Likely answers, Ask about a card, Your model: Apple, a local server or a cloud model) over the Wi-Fi off checklist panel; cloud models are listed under "Waits for the network" |
 | Team | Share knowledge with the team | Auto tags/Knowledge Base/Sync ledger; sub-title "Give everyone the same workspace" with `ctrl-settings.yaml` and the preset screenshot |

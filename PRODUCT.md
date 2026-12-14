@@ -20,13 +20,13 @@ Lead promise (confirmed): **Stay in control as AI agents do the work.** CTRL is 
 
 - **Deciders:** agents leave questions as files in the repo; you answer with one key and CTRL writes the answer back into the file for the agent to read.
 - **Branches:** finds branches agents left unfinished (not merged, stale, upstream gone, worktrees) with behind/ahead and changed lines.
-- **History and Questions:** searchable Claude Code and Codex conversations from `~/.claude` and `~/.codex`, and the significant questions and answers in them.
+- **History, Archive and Questions:** searchable Claude Code, Codex and Antigravity conversations from `~/.claude`, `~/.codex` and `~/.gemini/antigravity`, an automatic local session archive (APFS clones) that keeps sessions after agents delete them, and the significant questions and answers in them.
 - **Local intelligence, cloud when wanted:** semantic search runs on the Mac. Summaries, Improve and questions use Apple's on-device model (one switch, on by default) or any OpenAI-compatible endpoint: a server the user runs on the Mac (LM Studio, Ollama, llama.cpp), which keeps text local and works offline, or a cloud model for more capability. Settings shows "Stays on this Mac" only for endpoints on the Mac. No remote fallback; CTRL never downloads weights.
 - **Team sharing through Git:** auto-tagged notes form a knowledge base synced to a GitHub repository; a `ctrl-settings.yaml` preset in a repo gives the whole team the same workspace settings.
 
 ## Operating Context
 
-Teams run Claude Code and Codex against their repositories. Agents write plans, decision files, logs and notes; CTRL opens a project folder or repository as a workspace. Workspace views: Read, Write, Split, Graph, Improve. Sidebar sections: Workspace, Deciders, History, Questions; document history is Versions. Knowledge sync uses the active GitHub CLI account.
+Teams run Claude Code, Codex and Antigravity against their repositories. Agents write plans, decision files, logs and notes; CTRL opens a project folder or repository as a workspace. Workspace views: Read, Write, Split, Graph, Improve. Sidebar sections: Workspace, Deciders, History, Questions; document history is Versions. Knowledge sync uses the active GitHub CLI account.
 
 ## Capabilities and Constraints
 

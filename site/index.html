@@ -166,11 +166,11 @@ questions:
     <section class="sheet" id="history" data-sheet="5" aria-labelledby="history-title">
       <div class="sheet-inner">
         <h2 id="history-title">Explore entire conversation history with your agents</h2>
-        <p class="sheet-lede">CTRL reads every agent session saved on your Mac in <code>~/.claude</code> and <code>~/.codex</code>, so last week’s reasoning is still there when a branch or a decision needs it.</p>
+        <p class="sheet-lede">CTRL reads every agent session saved on your Mac in <code>~/.claude</code>, <code>~/.codex</code> and <code>~/.gemini/antigravity</code>, and archives a local copy before agents delete old transcripts.</p>
         <div class="pose-answer">
           <dl class="ledger">
             <div><dt>Sessions</dt><dd>Every session across your projects, newest first, with its prompts in order and the conversation that followed each one.</dd></div>
-            <div><dt>Sources</dt><dd>Add <code>~/.claude</code> or <code>~/.codex</code> once, then filter sessions by source and project or search your prompts.</dd></div>
+            <div><dt>Sources</dt><dd>Add <code>~/.claude</code>, <code>~/.codex</code>, <code>~/.gemini/antigravity</code> or backup folders once, then filter sessions by source and project or search your prompts.</dd></div>
             <div><dt>Files touched</dt><dd>Each session lists the files it referenced, and each document shows the sessions that mention it.</dd></div>
           </dl>
           <figure class="print">
@@ -180,6 +180,14 @@ questions:
             <figcaption>An agent session from the fictional Field Notes workspace, prompt by prompt.</figcaption>
           </figure>
         </div>
+        <h3 class="sub-title">Keep sessions after agents delete them</h3>
+        <p class="sheet-lede">Some coding agents delete old transcripts after about 30 days. CTRL copies every session you typed in onto your Mac, so past reasoning stays searchable after the original is gone.</p>
+        <dl class="ledger ledger-row ledger-row-4">
+          <div><dt>Automatic copies</dt><dd>CTRL copies new and changed sessions at launch and every hour while open, including subagent transcripts, uploads and tool output.</dd></div>
+          <div><dt>Almost no extra space</dt><dd>Copies are APFS clones, so they use disk space only after the original changes or disappears. Rewritten transcripts move their earlier copy to <code>previous/</code>.</dd></div>
+          <div><dt>Stays in History</dt><dd>When an agent deletes a transcript, <strong>History</strong> reads CTRL’s copy under the same source and marks it <strong>Archived</strong>. Question marks, reviews, answers and file links stay attached.</dd></div>
+          <div><dt>You decide what stays</dt><dd>CTRL never deletes a copy by itself. Open <strong>Settings › Archive</strong> to see how many sessions exist only in CTRL, leave out a project or turn archiving off.</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -217,7 +225,7 @@ questions:
             <ul class="flight-list">
               <li><strong>Deciders.</strong> Answers are written into files in your repository.</li>
               <li><strong>Branches.</strong> Read from your local Git repositories.</li>
-              <li><strong>History and Questions.</strong> Read from <code>~/.claude</code> and <code>~/.codex</code>.</li>
+              <li><strong>History, Archive and Questions.</strong> Read from <code>~/.claude</code>, <code>~/.codex</code>, <code>~/.gemini/antigravity</code> and CTRL’s local archive.</li>
               <li><strong>Search by meaning.</strong> Apple’s on-device sentence embeddings, with keyword and filename matches.</li>
               <li><strong>Summaries, likely answers and card questions.</strong> Apple’s model, or a model server running on your Mac.</li>
               <li><strong>Read, Write, Split and Versions.</strong> Plain files on your disk.</li>
@@ -290,7 +298,7 @@ workspace:
             <ul class="first-steps">
               <li>Choose <strong>Explore Example</strong> to open Field Notes and answer its questions in <strong>Deciders</strong>.</li>
               <li>Choose <strong>File › Open Workspace</strong> and pick your repository.</li>
-              <li>In <strong>History</strong>, add <code>~/.claude</code> or <code>~/.codex</code>.</li>
+              <li>In <strong>History</strong>, CTRL finds <code>~/.claude</code>, <code>~/.codex</code> and <code>~/.gemini/antigravity</code> automatically and starts archiving your sessions.</li>
             </ul>
           </li>
         </ol>
