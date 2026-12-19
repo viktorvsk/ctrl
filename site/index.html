@@ -160,6 +160,14 @@ questions:
             <li><span class="balloon-num" aria-hidden="true">4</span><p><strong>Behind and ahead.</strong> Three weeks old, 28 commits behind <code>main</code>, with 2 of its own that nobody merged.</p></li>
           </ol>
         </div>
+        <h3 class="sub-title">Clean and sync every repository safely</h3>
+        <p class="sheet-lede">Press <strong>Clean &amp; Sync</strong> to remove merged branches and clean worktrees across the workspace, bring your secondary branch up to date with your main branch, and push both to remotes—without touching unmerged work.</p>
+        <dl class="ledger ledger-row ledger-row-4">
+          <div><dt>Two branches, per workspace</dt><dd>Configure each workspace’s main and optional secondary branch (such as <code>main</code> and <code>unstable</code>, or <code>master</code> and <code>dev</code>) in <strong>Settings › Workspace</strong> or in the sheet.</dd></div>
+          <div><dt>Safe deletion</dt><dd>Removes local branches and clean linked worktrees fully merged into main, and optionally merged remote branches. Unmerged, dirty or in-use worktrees stay untouched.</dd></div>
+          <div><dt>Fast-forward or rebase</dt><dd>Fast-forwards the secondary branch from main, or rebases local unpushed commits cleanly. Conflicts abort immediately, and pushed history is never force-pushed.</dd></div>
+          <div><dt>Clear warnings</dt><dd>Does everything it can safely across all repositories, then lists every branch ahead of main, dirty worktree or skipped remote in one copyable report.</dd></div>
+        </dl>
       </div>
     </section>
 
