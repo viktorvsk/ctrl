@@ -22,7 +22,7 @@ Lead promise (confirmed): **Stay in control as AI agents do the work.** CTRL is 
 - **Branches:** finds branches agents left unfinished (not merged, stale, upstream gone, worktrees) with behind/ahead and changed lines, and **Clean & Sync** safely deletes merged branches and clean worktrees, fast-forwards or locally rebases a configurable secondary branch from the workspace's main branch, pushes both, and warns on unmerged or dirty work.
 - **History, Archive and Questions:** searchable Claude Code, Codex and Antigravity conversations from `~/.claude`, `~/.codex` and `~/.gemini/antigravity`, an automatic local session archive (APFS clones) that keeps sessions after agents delete them, and the significant questions and answers in them.
 - **Local intelligence, cloud when wanted:** semantic search runs on the Mac. Summaries, Improve and questions use Apple's on-device model (one switch, on by default) or any OpenAI-compatible endpoint: a server the user runs on the Mac, local network or Tailscale (LM Studio, Ollama, llama.cpp over HTTP or HTTPS), which keeps text local and works offline when on the Mac, or a cloud model for more capability. Settings shows "Stays on this Mac" only for endpoints on the Mac. No remote fallback; CTRL never downloads weights.
-- **Team sharing through Git:** auto-tagged notes form a knowledge base synced to a GitHub repository; a `ctrl-settings.yaml` preset in a repo gives the whole team the same workspace settings.
+- **Team sharing through Git & local MCP:** auto-tagged notes form a knowledge base synced to a GitHub repository; a `ctrl-settings.yaml` preset in a repo gives the whole team the same workspace settings; an optional read-only loopback MCP server (`http://127.0.0.1:47821/mcp`) lets agents on the Mac query workspaces, Knowledge Base documents, archived conversations, typed messages, significant questions and decider threads.
 
 ## Operating Context
 
@@ -42,9 +42,9 @@ Teams run Claude Code, Codex and Antigravity against their repositories. Agents 
 
 ## Evidence on Hand
 
-- 60-second feature tour video with music and on-screen captions (`site/video/`), built from the real UI with the bundled sample workspace.
+- 32-second 1080p 60fps Cinetic launch video (`site/video/`) in the Engineering Pad identity, built from real screenshots and measured Engineering Pad UI motion with licensed music ("Origami" by Scott Buckley, CC BY 4.0) and CC0 foley.
 - Screenshots of Deciders, Branches, History, Questions, Split mode, the graph and the settings preset prompt (`site/screenshots/`), captured from the redesigned app with a fictional "Field Notes" team workspace (authors Dana, Claude, Codex).
-- A 12-second muted hero loop of the tour's opening (`site/video/ctrl-hero-loop.*`).
+- An 11.2-second muted hero loop of the tour's opening (`site/video/ctrl-hero-loop.*`).
 - Sample content: the "Field Notes" example workspace (release plan, beta checklist, decisions).
 - No testimonials, customer logos, press or metrics exist; do not fabricate them.
 

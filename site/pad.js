@@ -47,8 +47,8 @@
       video.pause();
       video.replaceChildren();
       const sources = [
-        ["./video/ctrl-tour-1080.webm", 'video/webm; codecs="av01.0.08M.08, opus"', "(min-width: 761px)"],
-        ["./video/ctrl-tour.webm", 'video/webm; codecs="av01.0.05M.08, opus"'],
+        ["./video/ctrl-tour-1080.webm", 'video/webm; codecs="vp9, opus"', "(min-width: 761px)"],
+        ["./video/ctrl-tour.webm", 'video/webm; codecs="vp9, opus"'],
         ["./video/ctrl-tour.mp4", 'video/mp4; codecs="avc1.640028, mp4a.40.2"'],
       ];
       for (const [src, type, media] of sources) {
