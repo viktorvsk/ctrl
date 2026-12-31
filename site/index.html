@@ -147,7 +147,7 @@ questions:
     <section class="sheet" id="branches" data-sheet="4" aria-labelledby="branches-title">
       <div class="sheet-inner">
         <h2 id="branches-title">Review branches agents never finished</h2>
-        <p class="sheet-lede">Agents start branches and worktrees, then move on to the next task. <strong>Workspace › Branches</strong> lists every repository in the workspace with who created each branch, how far it is behind and ahead, and the lines it changes, so you can finish, merge or delete what an agent started.</p>
+        <p class="sheet-lede">Agents start branches and worktrees, then move on to the next task. <strong>Workspace › Branches</strong> lists every repository in the workspace with its configured remotes, whether it is deployed to a remote, and GitHub private or public visibility, alongside who created each branch, how far it is behind and ahead, and the lines it changes.</p>
         <div class="callout-layout">
           <figure class="print balloon-print">
             <a class="crop" href="./screenshots/branches.webp" aria-label="View the full-size Branches screenshot" style="--cx: 300; --cy: 470; --cw: 560; --ch: 330">
@@ -172,7 +172,7 @@ questions:
         <p class="sheet-lede">Press <strong>Clean &amp; Sync</strong> to remove merged branches and clean worktrees across the workspace, bring your secondary branch up to date with your main branch, and push both to remotes—without touching unmerged work.</p>
         <dl class="ledger ledger-row ledger-row-4">
           <div><dt>Two branches, per workspace</dt><dd>Configure each workspace’s main and optional secondary branch (such as <code>main</code> and <code>unstable</code>, or <code>master</code> and <code>dev</code>) in <strong>Settings › Workspace</strong> or in the sheet.</dd></div>
-          <div><dt>Safe deletion</dt><dd>Removes local branches and clean linked worktrees fully merged into main, and optionally merged remote branches. Unmerged, dirty or in-use worktrees stay untouched.</dd></div>
+          <div><dt>Safe deletion</dt><dd>Removes local branches (including squash-merged, rebased and cherry-picked work), clean linked worktrees and redundant local clones already on main, and optionally merged remote branches. Unmerged, dirty or in-use worktrees stay untouched.</dd></div>
           <div><dt>Fast-forward or rebase</dt><dd>Fast-forwards the secondary branch from main, or rebases local unpushed commits cleanly. Conflicts abort immediately, and pushed history is never force-pushed.</dd></div>
           <div><dt>Clear warnings</dt><dd>Does everything it can safely across all repositories, then lists every branch ahead of main, dirty worktree or skipped remote in one copyable report.</dd></div>
         </dl>
@@ -240,7 +240,7 @@ questions:
             <h3 class="flight-title">Works with Wi-Fi off</h3>
             <ul class="flight-list">
               <li><strong>Deciders.</strong> Answers are written into files in your repository.</li>
-              <li><strong>Branches.</strong> Read from your local Git repositories.</li>
+              <li><strong>Branches.</strong> Read from your local Git repositories, with cached GitHub visibility.</li>
               <li><strong>History, Archive and Questions.</strong> Read from <code>~/.claude</code>, <code>~/.codex</code>, <code>~/.gemini/antigravity</code> and CTRL’s local archive.</li>
               <li><strong>Search by meaning.</strong> Apple’s on-device sentence embeddings, with keyword and filename matches.</li>
               <li><strong>Summaries, likely answers and card questions.</strong> Apple’s model, or a model server running on your Mac.</li>
